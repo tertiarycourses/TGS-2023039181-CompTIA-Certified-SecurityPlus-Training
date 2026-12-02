@@ -1,0 +1,8 @@
+entry_id,type,date,start_sgt,end_sgt,description
+FREEZE-01,change freeze,2026-11-01 to 2027-01-03,00:00,23:59,Peak trading change freeze for the November-December sales (about 3x normal traffic); emergency changes only
+MW-01,maintenance window,2026-11-29,01:00,05:00,Sunday infrastructure window
+MW-02,maintenance window,2026-12-13,01:00,05:00,Sunday infrastructure window
+MW-03,maintenance window,2027-01-10,01:00,05:00,Sunday infrastructure window
+CHG-2027-004,approved change,2027-01-10,01:00,04:00,DC01 and DC02 monthly patching with reboots (approved by CAB)
+MW-04,maintenance window,2027-01-17,01:00,05:00,Sunday infrastructure window
+MW-05,maintenance window,2027-01-24,01:00,03:00,Short Sunday window (two hours)

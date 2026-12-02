@@ -1,0 +1,8 @@
+service_id,service,business_owner,systems_to_back_up,max_tolerable_downtime_h,max_tolerable_data_loss_h,impact_per_hour_sgd,notes
+SVC-01,E-commerce website and StarRewards API,Daniel Wong,db-starrewards,4,0.25,13000,"About 30% of S$380m revenue; about 3x traffic in the November-December sales; containers are rebuilt from IaC, so only the database needs backup"
+SVC-02,Store card payments,Daniel Wong,,2,0,60000,"Card data is held by PayLink Asia; Northstar holds no card data to back up; stores need POS and the payment path"
+SVC-03,ERP (finance and procurement),OWNER_TO_CONFIRM,ERPDB01,24,4,5000,"Purchase orders, supplier payments and stock; the brief names no business owner"
+SVC-04,Warehouse management,Kumar Selvam,WMS01,8,1,8000,"Picking, conveyors and handheld scanners stop without WMS01"
+SVC-05,Store pricing,OWNER_TO_CONFIRM,LEGACY01,48,24,1500,"Stores keep trading on the previous day's prices"
+SVC-06,Identity and authentication,Jason Tan,DC01; DC02,4,24,20000,"Every on-premises service depends on the domain controllers"
+SVC-07,File services,Jason Tan,FS01,48,24,1000,"Shared drives, including HR files and contracts"

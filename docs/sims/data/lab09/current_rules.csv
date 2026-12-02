@@ -1,0 +1,12 @@
+rule_id,action,src_zone,dst_zone,service,justification
+C01,allow,HO_STAFF,any,any,Legacy rule - staff need everything (no ticket on record)
+C02,allow,GUEST_WIFI,any,any,Guest Wi-Fi routed to the core switch like staff Wi-Fi
+C03,allow,STORE,any,any,Store VLAN (POS + PC + CCTV) reaches head office over the site VPN
+C04,allow,POS,any,any,POS shares the store VLAN today
+C05,allow,VENDOR_VPN,any,any,ConveyTech shared account - added during conveyor install
+C06,allow,INTERNET,DMZ_CLOUD,tcp/443,Website and StarRewards API
+C07,allow,INTERNET,DATA_CENTRE,tcp/3389,Temporary remote support - date unknown
+C08,allow,WAREHOUSE_OT,any,any,Warehouse network
+C09,allow,DATA_CENTRE,any,any,Servers
+C10,deny,GUEST_WIFI,DATA_CENTRE,tcp/445,Block guest file sharing
+C11,deny,any,any,any,Default deny

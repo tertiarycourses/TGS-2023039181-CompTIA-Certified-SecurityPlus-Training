@@ -1,0 +1,20 @@
+{
+  "file_note": "Synthetic certificate details for training. Not a real certificate.",
+  "subject_cn": "LEGACY01.northstar.local",
+  "subject_alt_names": [],
+  "issuer_cn": "LEGACY01.northstar.local",
+  "serial": "01",
+  "not_before": "2016-05-01",
+  "not_after": "2026-05-01",
+  "public_key_algorithm": "RSA",
+  "key_bits": 1024,
+  "signature_algorithm": "sha1WithRSAEncryption",
+  "key_usage": ["digitalSignature", "keyEncipherment"],
+  "extended_key_usage": ["serverAuth"],
+  "chain": ["LEGACY01.northstar.local"],
+  "crl_distribution_point": "",
+  "ocsp_url": "",
+  "ocsp_status": "not available",
+  "ocsp_stapling": false,
+  "used_by": ["store-pricing application admin page on LEGACY01"]
+}

@@ -1,0 +1,25 @@
+department,headcount,campaign,emails_sent,clicked,credentials_entered,reported
+Finance,40,2026-Q1,40,12,8,3
+Finance,40,2026-Q2,40,10,7,4
+Finance,40,2026-Q3,40,9,6,6
+Procurement,15,2026-Q1,15,4,2,2
+Procurement,15,2026-Q2,15,3,1,3
+Procurement,15,2026-Q3,15,3,1,3
+HR,15,2026-Q1,15,3,1,4
+HR,15,2026-Q2,15,2,0,5
+HR,15,2026-Q3,15,2,0,5
+IT,45,2026-Q1,45,4,1,20
+IT,45,2026-Q2,45,3,0,22
+IT,45,2026-Q3,45,2,0,25
+E-commerce and Marketing,60,2026-Q1,60,11,4,10
+E-commerce and Marketing,60,2026-Q2,60,9,3,12
+E-commerce and Marketing,60,2026-Q3,60,8,2,15
+Head office other,175,2026-Q1,175,38,14,20
+Head office other,175,2026-Q2,175,34,11,25
+Head office other,175,2026-Q3,175,30,9,30
+Stores,400,2026-Q1,400,80,32,16
+Stores,400,2026-Q2,400,70,28,24
+Stores,400,2026-Q3,400,64,24,32
+Warehouse,150,2026-Q1,150,33,12,4
+Warehouse,150,2026-Q2,150,30,10,6
+Warehouse,150,2026-Q3,150,27,9,9

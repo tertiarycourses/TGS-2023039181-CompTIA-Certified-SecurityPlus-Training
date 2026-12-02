@@ -1,0 +1,30 @@
+{
+  "_note": "Fictional. The desired state of part of Northstar's cloud tenancy, as defined in the IaC templates in version control.",
+  "tenancy": "northstar-prod",
+  "resources": {
+    "bucket-backup": {
+      "type": "storage_bucket",
+      "region": "ap-southeast-1 (Singapore)",
+      "public_access": false,
+      "versioning": true,
+      "object_lock": true,
+      "encryption": "provider-managed key"
+    },
+    "db-starrewards": {
+      "type": "managed_database",
+      "region": "ap-southeast-1 (Singapore)",
+      "encryption_at_rest": true,
+      "public_endpoint": false,
+      "read_replica_regions": []
+    },
+    "log-flow": {
+      "type": "flow_logs",
+      "enabled": true,
+      "destination": "siem-forwarder"
+    },
+    "sg-web": {
+      "type": "security_group",
+      "ingress": ["tcp/443 from waf"]
+    }
+  }
+}

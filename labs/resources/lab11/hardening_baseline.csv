@@ -1,0 +1,12 @@
+control_id,setting,required_value,applies_to,sy0_801_technique,rationale
+B01,smb_v1,disabled,windows,Hardening,SMBv1 has no signing by default and is the protocol abused by EternalBlue-style worms
+B02,rdp_nla,required,windows,Access controls,Network Level Authentication forces authentication before a full RDP session is created
+B03,tls_min_version,1.2,all,Hardening,TLS 1.0 and 1.1 are deprecated and fail PCI DSS strong-cryptography expectations
+B04,local_admin_password,unique-rotated,windows,Access controls,A shared local administrator password lets one compromised server unlock every server
+B05,host_firewall,enabled,all,Firewalls,Host firewalls limit lateral movement even inside a trusted network segment
+B06,edr_agent,installed,all,Endpoint security (EDR),EDR records process activity and can contain a host remotely
+B07,audit_logging,enabled,all,Monitoring/alerting,Security events must be recorded and forwarded before anyone can alert on them
+B08,guest_account,disabled,windows,Hardening,Unused built-in accounts are an unmonitored way in
+B09,application_control,allow-list,all,Application control,Only approved executables run on a server - everything else is denied by default
+B10,os_support,supported,all,Hardening,An operating system without vendor security updates cannot be fully hardened
+B11,print_spooler,disabled,servers-without-printing,Hardening,The print spooler service is a well-known privilege-escalation path and is not needed on most servers

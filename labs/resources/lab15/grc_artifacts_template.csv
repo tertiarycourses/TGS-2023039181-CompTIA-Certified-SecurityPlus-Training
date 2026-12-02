@@ -1,0 +1,13 @@
+doc_id,title,artifact_type,subtype,gap_note
+DOC-01,Information Security Policy,,,
+DOC-02,Incident Response Plan,,,
+DOC-03,CIS Benchmark - Windows Server 2016 (downloaded copy),,,
+DOC-04,Windows Server Build Baseline,,,
+DOC-05,Password and Authentication Standard,,,
+DOC-06,New Starter Account Creation Procedure,,,
+DOC-07,Ransomware Containment Runbook (draft),,,
+DOC-08,Store Trading Continuity Plan,,,
+DOC-09,Data Centre Recovery Plan,,,
+DOC-10,Acceptable Use Policy,,,
+DOC-11,Cloud Web Application Reference Architecture,,,
+DOC-12,Vendor Advisory ADV-2026-031 - VPN appliance update,,,

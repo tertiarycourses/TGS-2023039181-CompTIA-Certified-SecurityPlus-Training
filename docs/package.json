@@ -1,0 +1,1 @@
+{ "private": true, "type": "module", "description": "Lets Node load the simulation modules for tools/test_sims.mjs. Not needed by the browser." }

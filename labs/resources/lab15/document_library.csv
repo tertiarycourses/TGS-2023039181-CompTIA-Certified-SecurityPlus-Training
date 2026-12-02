@@ -1,0 +1,13 @@
+doc_id,title,description,listed_owner,last_reviewed
+DOC-01,Information Security Policy,"Management statement of intent for the security programme: scope, roles, the CISO's authority and the list of topic policies beneath it. Approved by the CEO.",Hannah Lee,2022-06-30
+DOC-02,Incident Response Plan,"Roles, severity levels, contact lists and phase-by-phase actions for responding to a security incident. Written in 2023 and never exercised.",Farah Aziz,2023-03-15
+DOC-03,CIS Benchmark - Windows Server 2016 (downloaded copy),"Third-party published recommendations for secure Windows Server 2016 settings, downloaded by the infrastructure team for reference.",Jason Tan,2024-01-10
+DOC-04,Windows Server Build Baseline,"Northstar's mandatory configuration settings for new Windows servers, derived from the CIS Benchmark with three documented exceptions.",Jason Tan,2025-02-20
+DOC-05,Password and Authentication Standard,"Minimum password length, lockout thresholds and which accounts must use MFA. Currently requires MFA for administrators only.",Hannah Lee,2024-09-01
+DOC-06,New Starter Account Creation Procedure,"Step-by-step instructions the service desk follows to create accounts, assign groups and issue a laptop when HR confirms a new starter.",Jason Tan,2025-05-12
+DOC-07,Ransomware Containment Runbook (draft),"Exact actions for the first hour of a suspected ransomware infection: isolate hosts through EDR, disable affected accounts, preserve evidence, escalate.",Farah Aziz,2025-11-03
+DOC-08,Store Trading Continuity Plan,"How the 24 stores keep trading if card terminals or the store VPN fail: manual procedures, cash-only signage and escalation to head office.",OWNER_TO_CONFIRM,2023-08-01
+DOC-09,Data Centre Recovery Plan,"Order and method for restoring DC01/DC02, ERPDB01, FS01 and WMS01 from BKP01 after loss of the co-located rack.",Jason Tan,2023-10-20
+DOC-10,Acceptable Use Policy,"Rules for staff use of email, internet, laptops and company data. Written in 2021; it does not mention AI tools or personal devices.",Siti Rahman,2021-04-01
+DOC-11,Cloud Web Application Reference Architecture,"Provider-published design pattern for a resilient, segmented web application tier with a WAF, private subnets and a managed database.",Daniel Wong,2024-07-15
+DOC-12,Vendor Advisory ADV-2026-031 - VPN appliance update,"Notice from the firewall vendor describing a remotely exploitable flaw in the VPN feature and the patched software version to install.",Jason Tan,2026-10-02

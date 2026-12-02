@@ -1,0 +1,26 @@
+{
+  "transfer": "LEGACY01 nightly store price files",
+  "transfer_date": "2026-11-19",
+  "files": [
+    {
+      "name": "prices_S03_20261119.csv",
+      "bytes": 445,
+      "sha256": "ba9af15387383c10959f133621393a1215103b5cc6e197b325701bcd32034240"
+    },
+    {
+      "name": "prices_S07_20261119.csv",
+      "bytes": 444,
+      "sha256": "c49b9c8aebe203320e75a06e4e58e471a824ee3eb10cdff5142277f15d2f58cf"
+    },
+    {
+      "name": "prices_S12_20261119.csv",
+      "bytes": 445,
+      "sha256": "19641edd2e781db573a6c154996018f1c3d645f643334e48484d195d6eecfa00"
+    }
+  ],
+  "hmac_sha256": "043d00e8a9d6cf36db368c9fd6a159584d4fe397975b51209bcf9003b57eddd9",
+  "signature": "1f5d8145c9c207dfff15d8987109f48bfafe20c02a2abaf0c89f66b87463b25744b7310b149467b32cf16cf5fee11a1d81dc8aa0ad8347085c8efcda8645e98173acf9dd9627d24772a9ac448df88e2bc7d9438e7d79bb577f1233e08a125a547408982bc8d3b2fdd9598132f4446a97cbd19e59cc1c4e98d4de0f8403e64645",
+  "signature_scheme": "toy-rsa-sha256 (training only)",
+  "signing_key": "legacy01_signing_public.json",
+  "note": "Re-sent by email on 2026-11-19 23:48 SGT as a 'corrected' manifest"
+}

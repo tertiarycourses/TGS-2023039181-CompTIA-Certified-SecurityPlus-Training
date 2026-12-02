@@ -1,0 +1,17 @@
+From: independent.researcher@example.net
+To: security@northstar.example
+Date: Wed, 11 Nov 2026 22:14:05 +0800
+Subject: Possible data exposure in StarRewards API
+
+Hello Northstar security team,
+
+While using the StarRewards app on my own account I noticed that the order-status call
+uses sequential numbers. When I changed my order number by one, the API returned someone
+else's order with a delivery address and loyalty balance. I stopped after one request and
+have not kept the data.
+
+I found your responsible disclosure page. Is there a bounty for this? I am happy to wait
+for a fix before I write about it. Please confirm you have received this.
+
+Regards,
+An independent security researcher

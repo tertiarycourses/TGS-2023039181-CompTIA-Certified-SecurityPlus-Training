@@ -1,0 +1,8 @@
+segment,ssid_or_vlan,subnet,routed_on,status,notes
+Head office staff wired,VLAN 10,10.10.0.0/18,CORE-SW1,current,Flat office network inside 10.10.0.0/16 (synthetic addressing)
+Head office staff Wi-Fi,SSID NS-STAFF / VLAN 100,10.10.100.0/22,CORE-SW1,current,Staff authenticate to Wi-Fi through DC01 (synthetic detail)
+Head office guest Wi-Fi,SSID NS-GUEST / VLAN 200,10.10.200.0/22,CORE-SW1,current,Separate SSID but routed on the same core switch as staff networks
+Boardroom display,VLAN 40,10.10.40.20/32,CORE-SW1,current,Screen-casting receiver used in the boardroom
+Stores (24),Store VLAN per store,10.20.0.0/16 (10.20.<store>.0/24),Site-to-site VPN to head office,current,POS terminals; store PC and CCTV share one store VLAN
+Data centre,Server VLANs,10.30.0.0/16,FW-DC cluster,current,"DC01, DC02, FS01, ERPDB01, WMS01, BKP01, LEGACY01 (synthetic addressing)"
+Guest Wi-Fi (target),SSID NS-GUEST / VLAN 250,172.16.50.0/24,FW-DC cluster guest interface,PROPOSED,Guest traffic terminates on a dedicated firewall interface and goes to the internet only

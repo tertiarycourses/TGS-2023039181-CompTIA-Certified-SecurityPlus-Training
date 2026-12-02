@@ -1,0 +1,19 @@
+flow_id,src_zone,dst_zone,service,business_need,requested_by
+RF-01,POS,PAYLINK,tcp/443,Card authorisation from store POS terminals to PayLink Asia,Daniel Wong
+RF-02,POS,DATA_CENTRE,tcp/8443,POS terminals download the nightly store price file from the store-pricing service,Jason Tan
+RF-03,STORE,DATA_CENTRE,tcp/443,Store PC uses the ERP web portal for stock and orders,Jason Tan
+RF-04,STORE,DATA_CENTRE,udp/53,Store devices resolve names through the domain controllers,Jason Tan
+RF-05,HO_STAFF,DATA_CENTRE,tcp/443,Staff use ERP and internal web applications,Vikram Nair
+RF-06,HO_STAFF,DATA_CENTRE,tcp/445,Staff use file shares on FS01,Vikram Nair
+RF-07,HO_STAFF,INTERNET,tcp/443,Staff reach the SaaS productivity suite and the web,Vikram Nair
+RF-08,GUEST_WIFI,INTERNET,tcp/443,Guests browse the web over HTTPS,Vikram Nair
+RF-09,GUEST_WIFI,INTERNET,tcp/80,Guests reach captive-portal and plain web pages,Vikram Nair
+RF-10,GUEST_WIFI,INTERNET,udp/53,Guests resolve names through public DNS,Vikram Nair
+RF-11,WAREHOUSE_OT,DATA_CENTRE,tcp/8443,Handheld scanners and conveyor PLCs exchange orders with the WMS01 API,Kumar Selvam
+RF-12,VENDOR_VPN,WAREHOUSE_OT,tcp/44818,ConveyTech maintains the conveyor PLCs (EtherNet/IP),Kumar Selvam
+RF-13,INTERNET,DMZ_CLOUD,tcp/443,Customers use shop.northstar.example and the StarRewards app API,Daniel Wong
+RF-14,DMZ_CLOUD,PAYLINK,tcp/443,The website payment page sends card payments to PayLink Asia,Daniel Wong
+RF-15,DATA_CENTRE,DMZ_CLOUD,tcp/443,The ERP pushes stock and order updates to the cloud platform,Jason Tan
+RF-16,MGMT,DATA_CENTRE,tcp/22,Administrators manage Linux appliances over SSH from the management network,Jason Tan
+RF-17,MGMT,DATA_CENTRE,tcp/3389,Administrators manage Windows servers over RDP from the management network,Jason Tan
+RF-18,DATA_CENTRE,INTERNET,tcp/443,Servers download patches and security updates,Jason Tan

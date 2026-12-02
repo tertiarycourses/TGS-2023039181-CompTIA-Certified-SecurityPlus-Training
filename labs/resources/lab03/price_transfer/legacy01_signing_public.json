@@ -1,0 +1,6 @@
+{
+  "key_id": "LEGACY01-PRICE-SIGNING",
+  "algorithm": "toy RSA, 1024-bit modulus, no padding - training only, never use in production",
+  "n": "5d0ba58ba5b7cd1da8ba016ebe7da48f3ff49a5739a83b633c1bf512e575e1a922386ad908655c0919958121f188e81f182f8f45c633e85e682d646c75b18aea5e5244f5c5eeb0dfb1b5787eb30bc5e63d78615b4db0e8528c4eee8f6fd424825799a9f8d141278ec1612cdca393fa81177e5d3b8acec899cd5b90563d2cfd79",
+  "e": 65537
+}

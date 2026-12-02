@@ -1,0 +1,14 @@
+asset_tag,hostname,ip,asset_type,location,recorded_owner,status,status_date
+NS-SRV-001,DC01,10.20.0.11,server,data centre,Jason Tan,in-service,2024-02-12
+NS-SRV-002,DC02,10.20.0.12,server,data centre,Jason Tan,in-service,2024-02-12
+NS-SRV-003,FS01,10.20.0.21,server,data centre,Jason Tan,in-service,2023-07-03
+NS-SRV-004,ERPDB01,10.20.0.31,server,data centre,,in-service,2019-05-20
+NS-SRV-005,WMS01,10.20.0.41,server,data centre,Kumar Selvam,in-service,2021-09-14
+NS-SRV-006,BKP01,10.20.0.51,server,data centre,Jason Tan,in-service,2024-02-12
+NS-SRV-007,LEGACY01,10.20.0.61,server,data centre,,in-service,2014-03-31
+NS-SRV-008,PRINT02,10.20.0.71,server,data centre,Jason Tan,decommissioned,2026-06-30
+NS-NET-001,FW-DC-01,10.20.0.1,firewall,data centre,Jason Tan,in-service,2025-01-15
+NS-WH-001,PLC-CONV-01,10.30.2.11,plc,warehouse Tuas,Kumar Selvam,in-service,2021-09-14
+NS-WH-002,PLC-CONV-02,10.30.2.12,plc,warehouse Tuas,Kumar Selvam,in-service,2021-09-14
+NS-LAP-0142,LAP-FIN-0142,10.10.12.42,laptop,head office,Finance department,in-service,2025-03-10
+NS-LAP-0198,LAP-HR-0198,,laptop,head office,HR department,disposed,2026-09-15

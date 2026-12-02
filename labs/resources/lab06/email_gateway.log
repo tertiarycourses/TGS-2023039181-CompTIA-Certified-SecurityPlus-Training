@@ -1,0 +1,114 @@
+# FICTIONAL email security gateway log - Northstar Retail Group (Lab 6). Times are SGT (+08:00).
+2026-08-10T08:36:00+08:00 direction=inbound action=deliver sender=news@retail-isac.example rcpt=vikram.nair@northstar.example subject="Member bulletin" verdict=clean
+2026-08-10T09:06:00+08:00 direction=inbound action=quarantine sender=promo38@bulk-offers.example rcpt=goh.kl@northstar.example subject="You have won a voucher" verdict=spam
+2026-08-10T09:12:00+08:00 direction=inbound action=quarantine sender=promo18@bulk-offers.example rcpt=quek.lt@northstar.example subject="You have won a voucher" verdict=spam
+2026-08-10T09:40:00+08:00 direction=inbound action=quarantine sender=promo71@bulk-offers.example rcpt=lim.boon@northstar.example subject="You have won a voucher" verdict=spam
+2026-08-10T09:44:00+08:00 direction=inbound action=deliver sender=billing@paylink-asia.example rcpt=goh.kl@northstar.example subject="Settlement report" verdict=clean
+2026-08-10T09:47:00+08:00 direction=inbound action=deliver sender=billing@paylink-asia.example rcpt=yap.sl@northstar.example subject="Settlement report" verdict=clean
+2026-08-10T09:56:00+08:00 direction=inbound action=deliver sender=news@retail-isac.example rcpt=mei.ling.goh@northstar.example subject="Member bulletin" verdict=clean
+2026-08-10T10:16:00+08:00 direction=inbound action=deliver sender=noreply@swiftship.example rcpt=toh.bh@northstar.example subject="Delivery schedule update" verdict=clean
+2026-08-10T11:34:00+08:00 direction=inbound action=deliver sender=news@retail-isac.example rcpt=vikram.nair@northstar.example subject="Member bulletin" verdict=clean
+2026-08-10T12:33:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=vikram.nair@northstar.example subject="Service notice" verdict=clean
+2026-08-10T12:47:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=toh.bh@northstar.example subject="Service notice" verdict=clean
+2026-08-10T13:00:00+08:00 direction=inbound action=deliver sender=sales@brightlamps.example rcpt=koh.wm@northstar.example subject="Quotation for Q4 stock" verdict=clean
+2026-08-10T13:06:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=ng.siew@northstar.example subject="Service notice" verdict=clean
+2026-08-10T14:52:00+08:00 direction=inbound action=deliver sender=sales@brightlamps.example rcpt=yap.sl@northstar.example subject="Quotation for Q4 stock" verdict=clean
+2026-08-10T16:28:00+08:00 direction=inbound action=deliver sender=sales@brightlamps.example rcpt=kumar.selvam@northstar.example subject="Quotation for Q4 stock" verdict=clean
+2026-08-10T16:51:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=nurul.huda@northstar.example subject="Service notice" verdict=clean
+2026-08-10T17:56:00+08:00 direction=inbound action=deliver sender=news@retail-isac.example rcpt=sim.cw@northstar.example subject="Member bulletin" verdict=clean
+2026-08-11T08:05:00+08:00 direction=inbound action=deliver sender=sales@brightlamps.example rcpt=goh.kl@northstar.example subject="Quotation for Q4 stock" verdict=clean
+2026-08-11T08:09:00+08:00 direction=inbound action=deliver sender=news@retail-isac.example rcpt=lau.kc@northstar.example subject="Member bulletin" verdict=clean
+2026-08-11T08:13:00+08:00 direction=inbound action=deliver sender=orders@harbourhome.example rcpt=kumar.selvam@northstar.example subject="Weekly order confirmation" verdict=clean
+2026-08-11T08:27:00+08:00 direction=inbound action=deliver sender=news@retail-isac.example rcpt=teo.ah@northstar.example subject="Member bulletin" verdict=clean
+2026-08-11T08:45:00+08:00 direction=inbound action=quarantine sender=promo24@bulk-offers.example rcpt=yap.sl@northstar.example subject="You have won a voucher" verdict=spam
+2026-08-11T08:46:00+08:00 direction=inbound action=deliver sender=news@retail-isac.example rcpt=aisha.r@northstar.example subject="Member bulletin" verdict=clean
+2026-08-11T08:52:10+08:00 direction=inbound action=quarantine sender=billing@northstar-support.example rcpt=ap@northstar.example subject="Overdue invoice 0811" attachment=Invoice_0811.html sha256=8a8fcb482e1f9214b6977e298d4e1ca4c94fb29b24c3ee49b1b4fa8cd6366ac3 verdict=malicious
+2026-08-11T09:11:00+08:00 direction=inbound action=deliver sender=noreply@swiftship.example rcpt=lau.kc@northstar.example subject="Delivery schedule update" verdict=clean
+2026-08-11T09:12:03+08:00 direction=inbound action=deliver sender=it-helpdesk@northstar-support.example rcpt=nurul.huda@northstar.example subject="Action required: mailbox storage full - re-validate your account" url=https://login.northstar-support.example/sso/validate verdict=clean sender_domain_age_days=2
+2026-08-11T09:12:05+08:00 direction=inbound action=deliver sender=it-helpdesk@northstar-support.example rcpt=lim.boon@northstar.example subject="Action required: mailbox storage full - re-validate your account" url=https://login.northstar-support.example/sso/validate verdict=clean sender_domain_age_days=2
+2026-08-11T09:12:07+08:00 direction=inbound action=deliver sender=it-helpdesk@northstar-support.example rcpt=aisha.r@northstar.example subject="Action required: mailbox storage full - re-validate your account" url=https://login.northstar-support.example/sso/validate verdict=clean sender_domain_age_days=2
+2026-08-11T09:12:09+08:00 direction=inbound action=deliver sender=it-helpdesk@northstar-support.example rcpt=tan.mei@northstar.example subject="Action required: mailbox storage full - re-validate your account" url=https://login.northstar-support.example/sso/validate verdict=clean sender_domain_age_days=2
+2026-08-11T09:12:11+08:00 direction=inbound action=deliver sender=it-helpdesk@northstar-support.example rcpt=ng.siew@northstar.example subject="Action required: mailbox storage full - re-validate your account" url=https://login.northstar-support.example/sso/validate verdict=clean sender_domain_age_days=2
+2026-08-11T09:12:13+08:00 direction=inbound action=deliver sender=it-helpdesk@northstar-support.example rcpt=goh.kl@northstar.example subject="Action required: mailbox storage full - re-validate your account" url=https://login.northstar-support.example/sso/validate verdict=clean sender_domain_age_days=2
+2026-08-11T09:20:00+08:00 direction=inbound action=deliver sender=news@retail-isac.example rcpt=quek.lt@northstar.example subject="Member bulletin" verdict=clean
+2026-08-11T09:20:41+08:00 event=click user=nurul.huda@northstar.example url=https://login.northstar-support.example/sso/validate action=allowed category=uncategorised
+2026-08-11T09:26:05+08:00 event=click user=aisha.r@northstar.example url=https://login.northstar-support.example/sso/validate action=allowed category=uncategorised
+2026-08-11T09:55:00+08:00 direction=inbound action=deliver sender=noreply@swiftship.example rcpt=aisha.r@northstar.example subject="Delivery schedule update" verdict=clean
+2026-08-11T11:40:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=ahmad.ismail@northstar.example subject="Service notice" verdict=clean
+2026-08-11T11:53:00+08:00 direction=inbound action=deliver sender=billing@paylink-asia.example rcpt=ong.peter@northstar.example subject="Settlement report" verdict=clean
+2026-08-11T11:55:00+08:00 direction=inbound action=deliver sender=sales@brightlamps.example rcpt=lim.boon@northstar.example subject="Quotation for Q4 stock" verdict=clean
+2026-08-11T13:45:00+08:00 direction=inbound action=quarantine sender=promo43@bulk-offers.example rcpt=teo.ah@northstar.example subject="You have won a voucher" verdict=spam
+2026-08-11T15:06:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=priya.k@northstar.example subject="Service notice" verdict=clean
+2026-08-11T16:51:00+08:00 direction=inbound action=deliver sender=news@retail-isac.example rcpt=quek.lt@northstar.example subject="Member bulletin" verdict=clean
+2026-08-11T16:59:00+08:00 direction=inbound action=quarantine sender=promo90@bulk-offers.example rcpt=ahmad.ismail@northstar.example subject="You have won a voucher" verdict=spam
+2026-08-11T17:22:00+08:00 direction=inbound action=deliver sender=orders@harbourhome.example rcpt=lim.boon@northstar.example subject="Weekly order confirmation" verdict=clean
+2026-08-12T08:01:00+08:00 direction=inbound action=deliver sender=sales@brightlamps.example rcpt=mei.ling.goh@northstar.example subject="Quotation for Q4 stock" verdict=clean
+2026-08-12T09:12:00+08:00 direction=inbound action=deliver sender=orders@harbourhome.example rcpt=tan.mei@northstar.example subject="Weekly order confirmation" verdict=clean
+2026-08-12T09:34:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=ong.peter@northstar.example subject="Service notice" verdict=clean
+2026-08-12T09:56:00+08:00 direction=inbound action=deliver sender=billing@paylink-asia.example rcpt=chen.wei@northstar.example subject="Settlement report" verdict=clean
+2026-08-12T09:57:00+08:00 direction=inbound action=quarantine sender=promo25@bulk-offers.example rcpt=goh.kl@northstar.example subject="You have won a voucher" verdict=spam
+2026-08-12T11:21:00+08:00 direction=inbound action=deliver sender=billing@paylink-asia.example rcpt=quek.lt@northstar.example subject="Settlement report" verdict=clean
+2026-08-12T11:34:00+08:00 direction=inbound action=deliver sender=sales@brightlamps.example rcpt=rachel.ong@northstar.example subject="Quotation for Q4 stock" verdict=clean
+2026-08-12T11:54:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=daniel.wong@northstar.example subject="Service notice" verdict=clean
+2026-08-12T12:02:00+08:00 direction=inbound action=deliver sender=billing@paylink-asia.example rcpt=yap.sl@northstar.example subject="Settlement report" verdict=clean
+2026-08-12T12:32:00+08:00 direction=inbound action=deliver sender=orders@harbourhome.example rcpt=teo.ah@northstar.example subject="Weekly order confirmation" verdict=clean
+2026-08-12T13:09:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=farah.aziz@northstar.example subject="Service notice" verdict=clean
+2026-08-12T13:42:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=foo.yt@northstar.example subject="Service notice" verdict=clean
+2026-08-12T15:11:00+08:00 direction=inbound action=quarantine sender=promo76@bulk-offers.example rcpt=siti.rahman@northstar.example subject="You have won a voucher" verdict=spam
+2026-08-12T16:47:00+08:00 direction=inbound action=deliver sender=news@retail-isac.example rcpt=ho.zy@northstar.example subject="Member bulletin" verdict=clean
+2026-08-12T16:56:00+08:00 direction=inbound action=deliver sender=noreply@swiftship.example rcpt=lee.jy@northstar.example subject="Delivery schedule update" verdict=clean
+2026-08-12T17:44:00+08:00 direction=inbound action=quarantine sender=promo78@bulk-offers.example rcpt=quek.lt@northstar.example subject="You have won a voucher" verdict=spam
+2026-08-12T17:57:00+08:00 direction=inbound action=deliver sender=news@retail-isac.example rcpt=rachel.ong@northstar.example subject="Member bulletin" verdict=clean
+2026-08-13T09:28:00+08:00 direction=inbound action=deliver sender=sales@brightlamps.example rcpt=toh.bh@northstar.example subject="Quotation for Q4 stock" verdict=clean
+2026-08-13T09:38:00+08:00 direction=inbound action=quarantine sender=promo33@bulk-offers.example rcpt=ahmad.ismail@northstar.example subject="You have won a voucher" verdict=spam
+2026-08-13T10:05:00+08:00 direction=inbound action=deliver sender=orders@harbourhome.example rcpt=seah.jm@northstar.example subject="Weekly order confirmation" verdict=clean
+2026-08-13T10:20:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=sim.cw@northstar.example subject="Service notice" verdict=clean
+2026-08-13T10:21:00+08:00 direction=inbound action=deliver sender=sales@brightlamps.example rcpt=hannah.lee@northstar.example subject="Quotation for Q4 stock" verdict=clean
+2026-08-13T11:45:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=goh.kl@northstar.example subject="Service notice" verdict=clean
+2026-08-13T11:58:00+08:00 direction=inbound action=deliver sender=billing@paylink-asia.example rcpt=yeo.ss@northstar.example subject="Settlement report" verdict=clean
+2026-08-13T12:26:00+08:00 direction=inbound action=quarantine sender=promo96@bulk-offers.example rcpt=jason.tan@northstar.example subject="You have won a voucher" verdict=spam
+2026-08-13T12:34:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=lee.jy@northstar.example subject="Service notice" verdict=clean
+2026-08-13T12:53:00+08:00 direction=inbound action=deliver sender=news@retail-isac.example rcpt=farah.aziz@northstar.example subject="Member bulletin" verdict=clean
+2026-08-13T14:33:00+08:00 direction=inbound action=deliver sender=sales@brightlamps.example rcpt=quek.lt@northstar.example subject="Quotation for Q4 stock" verdict=clean
+2026-08-13T14:38:00+08:00 direction=inbound action=quarantine sender=promo77@bulk-offers.example rcpt=kumar.selvam@northstar.example subject="You have won a voucher" verdict=spam
+2026-08-13T15:05:00+08:00 direction=inbound action=deliver sender=noreply@swiftship.example rcpt=rachel.ong@northstar.example subject="Delivery schedule update" verdict=clean
+2026-08-13T15:43:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=chen.wei@northstar.example subject="Service notice" verdict=clean
+2026-08-13T16:05:00+08:00 direction=inbound action=deliver sender=news@retail-isac.example rcpt=yap.sl@northstar.example subject="Member bulletin" verdict=clean
+2026-08-13T16:38:55+08:00 direction=outbound action=deliver sender=nurul.huda@northstar.example rcpt=accounts@harbourhome.example subject="Your bank details updated for next payment run" verdict=clean
+2026-08-13T17:50:00+08:00 direction=inbound action=deliver sender=sales@brightlamps.example rcpt=siti.rahman@northstar.example subject="Quotation for Q4 stock" verdict=clean
+2026-08-13T17:59:00+08:00 direction=inbound action=deliver sender=orders@harbourhome.example rcpt=priya.k@northstar.example subject="Weekly order confirmation" verdict=clean
+2026-08-14T08:06:00+08:00 direction=inbound action=deliver sender=orders@harbourhome.example rcpt=nurul.huda@northstar.example subject="Weekly order confirmation" verdict=clean
+2026-08-14T09:15:00+08:00 direction=inbound action=deliver sender=billing@paylink-asia.example rcpt=chua.lp@northstar.example subject="Settlement report" verdict=clean
+2026-08-14T09:27:00+08:00 direction=inbound action=quarantine sender=promo45@bulk-offers.example rcpt=kumar.selvam@northstar.example subject="You have won a voucher" verdict=spam
+2026-08-14T09:47:12+08:00 direction=inbound action=deliver sender=accounts@harbourhome.example rcpt=ap@northstar.example subject="Query: we did not change our bank account" verdict=clean
+2026-08-14T10:30:00+08:00 direction=inbound action=deliver sender=news@retail-isac.example rcpt=ho.zy@northstar.example subject="Member bulletin" verdict=clean
+2026-08-14T13:04:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=jason.tan@northstar.example subject="Service notice" verdict=clean
+2026-08-14T13:11:00+08:00 direction=inbound action=deliver sender=sales@brightlamps.example rcpt=aisha.r@northstar.example subject="Quotation for Q4 stock" verdict=clean
+2026-08-14T13:28:00+08:00 direction=inbound action=deliver sender=noreply@swiftship.example rcpt=raj.s@northstar.example subject="Delivery schedule update" verdict=clean
+2026-08-14T14:13:00+08:00 direction=inbound action=deliver sender=orders@harbourhome.example rcpt=mei.ling.goh@northstar.example subject="Weekly order confirmation" verdict=clean
+2026-08-14T14:54:00+08:00 direction=inbound action=deliver sender=noreply@swiftship.example rcpt=priya.k@northstar.example subject="Delivery schedule update" verdict=clean
+2026-08-14T15:11:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=wong.kh@northstar.example subject="Service notice" verdict=clean
+2026-08-14T15:43:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=seah.jm@northstar.example subject="Service notice" verdict=clean
+2026-08-14T15:58:00+08:00 direction=inbound action=deliver sender=billing@paylink-asia.example rcpt=siti.rahman@northstar.example subject="Settlement report" verdict=clean
+2026-08-14T16:37:00+08:00 direction=inbound action=quarantine sender=promo32@bulk-offers.example rcpt=ho.zy@northstar.example subject="You have won a voucher" verdict=spam
+2026-08-14T16:48:00+08:00 direction=inbound action=deliver sender=news@retail-isac.example rcpt=tan.mei@northstar.example subject="Member bulletin" verdict=clean
+2026-08-14T17:18:00+08:00 direction=inbound action=deliver sender=billing@paylink-asia.example rcpt=seah.jm@northstar.example subject="Settlement report" verdict=clean
+2026-08-14T17:26:00+08:00 direction=inbound action=deliver sender=noreply@swiftship.example rcpt=nurul.huda@northstar.example subject="Delivery schedule update" verdict=clean
+2026-08-14T17:35:00+08:00 direction=inbound action=quarantine sender=promo95@bulk-offers.example rcpt=hannah.lee@northstar.example subject="You have won a voucher" verdict=spam
+2026-08-15T09:01:00+08:00 direction=inbound action=deliver sender=sales@brightlamps.example rcpt=siti.rahman@northstar.example subject="Quotation for Q4 stock" verdict=clean
+2026-08-15T09:29:00+08:00 direction=inbound action=quarantine sender=promo10@bulk-offers.example rcpt=daniel.wong@northstar.example subject="You have won a voucher" verdict=spam
+2026-08-15T09:45:00+08:00 direction=inbound action=deliver sender=orders@harbourhome.example rcpt=raj.s@northstar.example subject="Weekly order confirmation" verdict=clean
+2026-08-15T10:18:00+08:00 direction=inbound action=deliver sender=sales@brightlamps.example rcpt=hannah.lee@northstar.example subject="Quotation for Q4 stock" verdict=clean
+2026-08-15T10:23:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=lau.kc@northstar.example subject="Service notice" verdict=clean
+2026-08-15T11:49:00+08:00 direction=inbound action=deliver sender=sales@brightlamps.example rcpt=vikram.nair@northstar.example subject="Quotation for Q4 stock" verdict=clean
+2026-08-15T13:03:00+08:00 direction=inbound action=quarantine sender=promo98@bulk-offers.example rcpt=tan.mei@northstar.example subject="You have won a voucher" verdict=spam
+2026-08-15T13:28:00+08:00 direction=inbound action=deliver sender=noreply@swiftship.example rcpt=foo.yt@northstar.example subject="Delivery schedule update" verdict=clean
+2026-08-15T14:20:00+08:00 direction=inbound action=deliver sender=sales@brightlamps.example rcpt=foo.yt@northstar.example subject="Quotation for Q4 stock" verdict=clean
+2026-08-15T14:43:00+08:00 direction=inbound action=deliver sender=orders@harbourhome.example rcpt=ahmad.ismail@northstar.example subject="Weekly order confirmation" verdict=clean
+2026-08-15T14:48:00+08:00 direction=inbound action=quarantine sender=promo85@bulk-offers.example rcpt=aisha.r@northstar.example subject="You have won a voucher" verdict=spam
+2026-08-15T15:57:00+08:00 direction=inbound action=deliver sender=billing@paylink-asia.example rcpt=ng.siew@northstar.example subject="Settlement report" verdict=clean
+2026-08-15T16:16:00+08:00 direction=inbound action=deliver sender=support@saas-suite.example rcpt=lee.jy@northstar.example subject="Service notice" verdict=clean
+2026-08-15T17:10:00+08:00 direction=inbound action=deliver sender=sales@brightlamps.example rcpt=farah.aziz@northstar.example subject="Quotation for Q4 stock" verdict=clean
+2026-08-15T17:31:00+08:00 direction=inbound action=deliver sender=news@retail-isac.example rcpt=toh.bh@northstar.example subject="Member bulletin" verdict=clean
+2026-08-15T17:37:00+08:00 direction=inbound action=deliver sender=orders@harbourhome.example rcpt=lau.kc@northstar.example subject="Weekly order confirmation" verdict=clean
+2026-08-15T17:47:00+08:00 direction=inbound action=deliver sender=news@retail-isac.example rcpt=daniel.wong@northstar.example subject="Member bulletin" verdict=clean

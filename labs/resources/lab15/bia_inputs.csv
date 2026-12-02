@@ -1,0 +1,5 @@
+process,business_owner,annual_revenue_sgd,trading_hours_per_year,average_impact_per_hour_sgd,peak_multiplier,key_dependencies,notes
+E-commerce orders (shop.northstar.example and StarRewards),Daniel Wong,114000000,8760,13014,3,"Cloud tenancy (containers, managed database); PayLink Asia; WAF; SaaS suite for staff","About 30% of revenue; peak season (Nov-Dec) brings about 3x normal traffic."
+Store card payments (POS in 24 stores),OWNER_TO_CONFIRM,266000000,4380,60731,2,"POS terminals; PayLink Asia; store VLAN; site-to-site VPN to head office","About 70% of revenue across 24 stores trading about 12 hours a day; cash-only fallback exists in the store continuity plan (synthetic estimate)."
+Warehouse fulfilment (Tuas),Kumar Selvam,,,8000,2,"WMS01; 60 Wi-Fi handheld scanners; conveyor PLCs maintained by ConveyTech; data centre link","Impact estimate (synthetic) = courier rebooking, overtime and late-delivery credits per hour of stoppage."
+Supplier payments and pricing (ERP),OWNER_TO_CONFIRM,,,2500,1,"ERPDB01; FS01; SaaS email for supplier contact; LEGACY01 for store pricing; BKP01","Impact estimate (synthetic) = late-payment charges and manual workarounds per hour."

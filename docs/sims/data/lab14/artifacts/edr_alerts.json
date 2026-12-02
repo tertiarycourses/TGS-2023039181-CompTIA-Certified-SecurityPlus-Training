@@ -1,0 +1,43 @@
+{
+  "console": "Northstar EDR (fictional)",
+  "exported": "2026-11-14T07:40:00+08:00",
+  "note": "WMS01 Windows events in wms01_security_events.csv were forwarded to the EDR console before the local log was cleared.",
+  "alerts": [
+    {
+      "alert_id": "EDR-0901",
+      "timestamp": "2026-11-14T02:29:44+08:00",
+      "host": "WMS01",
+      "severity": "critical",
+      "title": "Credential dumping attempt: procdump64.exe opened a handle to lsass.exe",
+      "action_taken": "blocked",
+      "user": "NORTHSTAR\\convey.vendor",
+      "process": "C:\\Users\\convey.vendor\\AppData\\Local\\Temp\\procdump64.exe -ma lsass.exe",
+      "parent": "powershell.exe",
+      "process_sha256": "5c1a9e0d7b3f42a8e6d1c0b9f8a7e6d5c4b3a2918f7e6d5c4b3a291807f6e5d4"
+    },
+    {
+      "alert_id": "EDR-0902",
+      "timestamp": "2026-11-14T02:33:09+08:00",
+      "host": "WMS01",
+      "severity": "high",
+      "title": "Encoded PowerShell command launched by an interactive user",
+      "action_taken": "detected",
+      "user": "NORTHSTAR\\convey.vendor",
+      "process": "powershell.exe -NoProfile -EncodedCommand ...",
+      "parent": "explorer.exe",
+      "process_sha256": "(signed Microsoft binary)"
+    },
+    {
+      "alert_id": "EDR-0903",
+      "timestamp": "2026-11-14T03:38:02+08:00",
+      "host": "WMS01",
+      "severity": "high",
+      "title": "Security event log cleared",
+      "action_taken": "detected",
+      "user": "NORTHSTAR\\convey.vendor",
+      "process": "wevtutil.exe cl Security",
+      "parent": "powershell.exe",
+      "process_sha256": "(signed Microsoft binary)"
+    }
+  ]
+}

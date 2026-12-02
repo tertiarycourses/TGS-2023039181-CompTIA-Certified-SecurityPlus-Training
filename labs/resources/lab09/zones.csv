@@ -1,0 +1,12 @@
+zone,trust,what_lives_here,source
+POS,restricted,"Point-of-sale terminals in the 24 stores (moved off the shared store VLAN in the target design)",scenario_brief: Network and sites
+STORE,low,"Store PC and CCTV recorders in each store",scenario_brief: Network and sites
+GUEST_WIFI,untrusted,"Guest Wi-Fi SSID at head office (today routed to the same core switch)",scenario_brief: Network and sites
+HO_STAFF,medium,"Head office staff laptops and staff Wi-Fi (today a flat 10.10.0.0/16)",scenario_brief: Network and sites
+WAREHOUSE_OT,restricted,"Tuas warehouse conveyor PLCs and the 60 Wi-Fi handheld scanners",scenario_brief: Network and sites
+DATA_CENTRE,high,"DC01, DC02, FS01, ERPDB01, WMS01, BKP01 and LEGACY01 in the co-located rack",scenario_brief: Network and sites
+DMZ_CLOUD,medium,"E-commerce website and StarRewards API in the public cloud tenancy, behind the WAF",scenario_brief: Cloud and SaaS
+VENDOR_VPN,untrusted,"Remote vendor sessions arriving on the vendor VPN (ConveyTech Automation)",scenario_brief: Third parties
+MGMT,high,"Out-of-band management network: jump hosts and device consoles for administrators (target design)",lab09 design
+INTERNET,untrusted,"Everything outside Northstar, including SaaS services",lab09 design
+PAYLINK,external-trusted,"PayLink Asia card payment processing endpoints",scenario_brief: Third parties

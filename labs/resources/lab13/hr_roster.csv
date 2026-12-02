@@ -1,0 +1,12 @@
+name,department,job_role,employment_status,last_day,notes
+Hannah Lee,Security,CISO,active,,
+Jason Tan,IT Infrastructure,IT Infrastructure Manager,active,,
+Farah Aziz,Security Operations,Security Operations Lead,active,,
+Clara Ng,Finance,Finance Clerk,leaver,2026-10-15,Resigned
+Ryan Koh,Marketing,Marketing Executive,active,,Internal transfer from Finance Approver on 2026-09-01
+Alicia Chua,Finance,Finance Clerk,active,,
+Teresa Yeo,Store Operations,Store Supervisor,active,,
+Daniel Wong,E-commerce,E-commerce Product Owner,active,,
+Kumar Selvam,Warehouse,Warehouse Operations Manager,active,,
+Siti Rahman,HR,HR Director,active,,
+Mei Ling Goh,Legal and Compliance,Data Protection Officer,active,,

@@ -1,0 +1,81 @@
+{"id": "EVT-0001", "ts": "2026-11-10T01:00:02+08:00", "source": "dc", "event_id": "4624", "account": "svc_backup", "logon_type": "5", "host": "BKP01"}
+{"id": "EVT-0002", "ts": "2026-11-10T01:00:09+08:00", "source": "dc", "event_id": "4624", "account": "svc_backup", "logon_type": "3", "host": "FS01"}
+{"id": "EVT-0003", "ts": "2026-11-10T02:10:11+08:00", "source": "vpn", "action": "login_failure", "user": "a.chua", "src_ip": "203.0.113.45", "result": "bad_password"}
+{"id": "EVT-0004", "ts": "2026-11-10T02:10:31+08:00", "source": "vpn", "action": "login_failure", "user": "r.koh", "src_ip": "203.0.113.45", "result": "bad_password"}
+{"id": "EVT-0005", "ts": "2026-11-10T02:10:58+08:00", "source": "vpn", "action": "login_failure", "user": "j.tan", "src_ip": "203.0.113.45", "result": "bad_password"}
+{"id": "EVT-0006", "ts": "2026-11-10T02:11:28+08:00", "source": "vpn", "action": "login_failure", "user": "k.selvam", "src_ip": "203.0.113.45", "result": "bad_password"}
+{"id": "EVT-0007", "ts": "2026-11-10T02:11:48+08:00", "source": "vpn", "action": "login_failure", "user": "d.wong", "src_ip": "203.0.113.45", "result": "bad_password"}
+{"id": "EVT-0008", "ts": "2026-11-10T02:12:10+08:00", "source": "vpn", "action": "login_failure", "user": "s.rahman", "src_ip": "203.0.113.45", "result": "bad_password"}
+{"id": "EVT-0009", "ts": "2026-11-10T02:12:36+08:00", "source": "vpn", "action": "login_failure", "user": "c.ng", "src_ip": "203.0.113.45", "result": "bad_password"}
+{"id": "EVT-0010", "ts": "2026-11-10T02:13:04+08:00", "source": "vpn", "action": "login_failure", "user": "t.yeo", "src_ip": "203.0.113.45", "result": "bad_password"}
+{"id": "EVT-0011", "ts": "2026-11-10T02:13:28+08:00", "source": "vpn", "action": "login_failure", "user": "h.lee", "src_ip": "203.0.113.45", "result": "bad_password"}
+{"id": "EVT-0012", "ts": "2026-11-10T02:13:57+08:00", "source": "vpn", "action": "login_failure", "user": "a.chua", "src_ip": "203.0.113.45", "result": "bad_password"}
+{"id": "EVT-0013", "ts": "2026-11-10T02:14:23+08:00", "source": "vpn", "action": "login_failure", "user": "r.koh", "src_ip": "203.0.113.45", "result": "bad_password"}
+{"id": "EVT-0014", "ts": "2026-11-10T02:14:48+08:00", "source": "vpn", "action": "login_failure", "user": "j.tan", "src_ip": "203.0.113.45", "result": "bad_password"}
+{"id": "EVT-0015", "ts": "2026-11-10T02:15:13+08:00", "source": "vpn", "action": "login_failure", "user": "k.selvam", "src_ip": "203.0.113.45", "result": "bad_password"}
+{"id": "EVT-0016", "ts": "2026-11-10T02:15:36+08:00", "source": "vpn", "action": "login_failure", "user": "d.wong", "src_ip": "203.0.113.45", "result": "bad_password"}
+{"id": "EVT-0017", "ts": "2026-11-10T02:31:47+08:00", "source": "dc", "event_id": "4624", "account": "svc_backup", "logon_type": "10", "host": "BKP01", "src_ip": "10.10.40.15"}
+{"id": "EVT-0018", "ts": "2026-11-10T02:43:58+08:00", "source": "dc", "event_id": "4720", "account": "temp.admin", "changed_by": "svc_backup"}
+{"id": "EVT-0019", "ts": "2026-11-10T02:44:13+08:00", "source": "dc", "event_id": "4728", "group": "Domain Admins", "member": "temp.admin", "changed_by": "svc_backup"}
+{"id": "EVT-0020", "ts": "2026-11-10T08:04:07+08:00", "source": "firewall", "action": "allow", "src_ip": "10.10.33.120", "dst_ip": "10.20.0.31", "dst_port": "443"}
+{"id": "EVT-0021", "ts": "2026-11-10T08:05:23+08:00", "source": "firewall", "action": "deny", "src_ip": "10.10.20.163", "dst_ip": "10.20.0.21", "dst_port": "443"}
+{"id": "EVT-0022", "ts": "2026-11-10T08:10:06+08:00", "source": "vpn", "action": "login_success", "user": "j.tan", "src_ip": "116.14.20.54", "result": "ok"}
+{"id": "EVT-0023", "ts": "2026-11-10T08:13:22+08:00", "source": "vpn", "action": "login_success", "user": "f.aziz", "src_ip": "116.14.21.31", "result": "ok"}
+{"id": "EVT-0024", "ts": "2026-11-10T08:16:51+08:00", "source": "vpn", "action": "login_success", "user": "d.wong", "src_ip": "116.14.22.199", "result": "ok"}
+{"id": "EVT-0025", "ts": "2026-11-10T08:18:33+08:00", "source": "dc", "event_id": "4624", "account": "s.rahman", "logon_type": "3", "host": "ERPDB01"}
+{"id": "EVT-0026", "ts": "2026-11-10T08:19:31+08:00", "source": "vpn", "action": "login_success", "user": "k.selvam", "src_ip": "116.14.23.26", "result": "ok"}
+{"id": "EVT-0027", "ts": "2026-11-10T08:22:31+08:00", "source": "vpn", "action": "login_success", "user": "a.chua", "src_ip": "116.14.24.161", "result": "ok"}
+{"id": "EVT-0028", "ts": "2026-11-10T08:25:51+08:00", "source": "vpn", "action": "login_success", "user": "r.koh", "src_ip": "116.14.25.22", "result": "ok"}
+{"id": "EVT-0029", "ts": "2026-11-10T08:28:08+08:00", "source": "vpn", "action": "login_success", "user": "h.lee", "src_ip": "116.14.26.226", "result": "ok"}
+{"id": "EVT-0030", "ts": "2026-11-10T08:31:21+08:00", "source": "vpn", "action": "login_success", "user": "s.rahman", "src_ip": "116.14.27.136", "result": "ok"}
+{"id": "EVT-0031", "ts": "2026-11-10T08:34:13+08:00", "source": "vpn", "action": "login_success", "user": "v.nair", "src_ip": "116.14.28.209", "result": "ok"}
+{"id": "EVT-0032", "ts": "2026-11-10T08:35:46+08:00", "source": "dc", "event_id": "4624", "account": "h.lee", "logon_type": "3", "host": "ERPDB01"}
+{"id": "EVT-0033", "ts": "2026-11-10T08:35:57+08:00", "source": "email", "sender_domain": "paylinkasia.example", "recipient": "k.selvam@northstar.example", "spf": "pass", "dkim": "pass", "dmarc": "pass", "action": "delivered", "subject": "Weekly settlement report"}
+{"id": "EVT-0034", "ts": "2026-11-10T08:37:55+08:00", "source": "vpn", "action": "login_success", "user": "m.goh", "src_ip": "116.14.29.240", "result": "ok"}
+{"id": "EVT-0035", "ts": "2026-11-10T09:01:05+08:00", "source": "vpn", "action": "login_failure", "user": "m.tan", "src_ip": "116.14.22.5", "result": "bad_password"}
+{"id": "EVT-0036", "ts": "2026-11-10T09:01:31+08:00", "source": "vpn", "action": "login_failure", "user": "m.tan", "src_ip": "116.14.22.5", "result": "bad_password"}
+{"id": "EVT-0037", "ts": "2026-11-10T09:01:58+08:00", "source": "vpn", "action": "login_failure", "user": "m.tan", "src_ip": "116.14.22.5", "result": "bad_password"}
+{"id": "EVT-0038", "ts": "2026-11-10T09:02:20+08:00", "source": "vpn", "action": "login_success", "user": "m.tan", "src_ip": "116.14.22.5", "result": "ok"}
+{"id": "EVT-0039", "ts": "2026-11-10T09:05:05+08:00", "source": "email", "sender_domain": "paylinkasia.example", "recipient": "s.rahman@northstar.example", "spf": "pass", "dkim": "pass", "dmarc": "pass", "action": "delivered", "subject": "Purchase order update"}
+{"id": "EVT-0040", "ts": "2026-11-10T09:07:21+08:00", "source": "firewall", "action": "allow", "src_ip": "10.10.51.135", "dst_ip": "10.20.0.21", "dst_port": "1433"}
+{"id": "EVT-0041", "ts": "2026-11-10T09:12:30+08:00", "source": "email", "sender_domain": "promo-blast.example", "recipient": "a.chua@northstar.example", "spf": "fail", "dkim": "none", "dmarc": "fail", "action": "quarantined", "subject": "Action required"}
+{"id": "EVT-0042", "ts": "2026-11-10T09:14:12+08:00", "source": "dc", "event_id": "4625", "account": "r.koh", "logon_type": "2", "host": "DC01"}
+{"id": "EVT-0043", "ts": "2026-11-10T09:26:54+08:00", "source": "dc", "event_id": "4624", "account": "j.tan", "logon_type": "3", "host": "FS01"}
+{"id": "EVT-0044", "ts": "2026-11-10T09:52:43+08:00", "source": "dc", "event_id": "4624", "account": "a.chua", "logon_type": "3", "host": "FS01"}
+{"id": "EVT-0045", "ts": "2026-11-10T09:53:43+08:00", "source": "firewall", "action": "allow", "src_ip": "10.10.37.138", "dst_ip": "10.20.0.11", "dst_port": "445"}
+{"id": "EVT-0046", "ts": "2026-11-10T10:02:25+08:00", "source": "email", "sender_domain": "swiftship.example", "recipient": "v.nair@northstar.example", "spf": "pass", "dkim": "pass", "dmarc": "pass", "action": "delivered", "subject": "Delivery manifest"}
+{"id": "EVT-0047", "ts": "2026-11-10T10:05:38+08:00", "source": "firewall", "action": "deny", "src_ip": "10.10.37.132", "dst_ip": "10.20.0.21", "dst_port": "3389"}
+{"id": "EVT-0048", "ts": "2026-11-10T10:15:30+08:00", "source": "dc", "event_id": "4624", "account": "adm.jtan", "logon_type": "10", "host": "DC01", "src_ip": "10.10.5.20"}
+{"id": "EVT-0049", "ts": "2026-11-10T10:30:13+08:00", "source": "dc", "event_id": "4624", "account": "f.aziz", "logon_type": "3", "host": "FS01"}
+{"id": "EVT-0050", "ts": "2026-11-10T10:46:53+08:00", "source": "firewall", "action": "deny", "src_ip": "10.10.22.123", "dst_ip": "10.20.0.31", "dst_port": "443"}
+{"id": "EVT-0051", "ts": "2026-11-10T10:49:44+08:00", "source": "dc", "event_id": "4624", "account": "v.nair", "logon_type": "3", "host": "FS01"}
+{"id": "EVT-0052", "ts": "2026-11-10T10:50:43+08:00", "source": "dc", "event_id": "4625", "account": "v.nair", "logon_type": "2", "host": "DC01"}
+{"id": "EVT-0053", "ts": "2026-11-10T11:13:31+08:00", "source": "email", "sender_domain": "invoice-alerts.example", "recipient": "a.chua@northstar.example", "spf": "fail", "dkim": "none", "dmarc": "fail", "action": "quarantined", "subject": "Action required"}
+{"id": "EVT-0054", "ts": "2026-11-10T11:20:41+08:00", "source": "dc", "event_id": "4728", "group": "Store Managers", "member": "s.lim", "changed_by": "adm.jtan"}
+{"id": "EVT-0055", "ts": "2026-11-10T11:21:04+08:00", "source": "dc", "event_id": "4624", "account": "k.selvam", "logon_type": "3", "host": "FS01"}
+{"id": "EVT-0056", "ts": "2026-11-10T11:21:16+08:00", "source": "email", "sender_domain": "supplier-one.example", "recipient": "m.goh@northstar.example", "spf": "pass", "dkim": "pass", "dmarc": "pass", "action": "delivered", "subject": "Weekly settlement report"}
+{"id": "EVT-0057", "ts": "2026-11-10T11:31:32+08:00", "source": "dc", "event_id": "4625", "account": "j.tan", "logon_type": "2", "host": "DC01"}
+{"id": "EVT-0058", "ts": "2026-11-10T11:37:10+08:00", "source": "firewall", "action": "deny", "src_ip": "10.10.19.108", "dst_ip": "10.20.0.21", "dst_port": "443"}
+{"id": "EVT-0059", "ts": "2026-11-10T11:45:11+08:00", "source": "firewall", "action": "deny", "src_ip": "10.10.5.246", "dst_ip": "10.20.0.21", "dst_port": "1433"}
+{"id": "EVT-0060", "ts": "2026-11-10T11:56:58+08:00", "source": "dc", "event_id": "4624", "account": "m.goh", "logon_type": "3", "host": "DC01"}
+{"id": "EVT-0061", "ts": "2026-11-10T12:04:50+08:00", "source": "firewall", "action": "allow", "src_ip": "10.10.60.26", "dst_ip": "10.20.0.31", "dst_port": "1433"}
+{"id": "EVT-0062", "ts": "2026-11-10T12:33:13+08:00", "source": "dc", "event_id": "4624", "account": "k.selvam", "logon_type": "3", "host": "DC01"}
+{"id": "EVT-0063", "ts": "2026-11-10T12:33:56+08:00", "source": "dc", "event_id": "4625", "account": "r.koh", "logon_type": "2", "host": "DC01"}
+{"id": "EVT-0064", "ts": "2026-11-10T12:40:45+08:00", "source": "dc", "event_id": "4624", "account": "k.selvam", "logon_type": "3", "host": "FS01"}
+{"id": "EVT-0065", "ts": "2026-11-10T12:43:19+08:00", "source": "firewall", "action": "allow", "src_ip": "10.10.40.133", "dst_ip": "10.20.0.31", "dst_port": "443"}
+{"id": "EVT-0066", "ts": "2026-11-10T12:58:07+08:00", "source": "email", "sender_domain": "supplier-one.example", "recipient": "k.selvam@northstar.example", "spf": "pass", "dkim": "pass", "dmarc": "pass", "action": "delivered", "subject": "Delivery manifest"}
+{"id": "EVT-0067", "ts": "2026-11-10T13:14:32+08:00", "source": "email", "sender_domain": "northstar-retai1.example", "recipient": "a.chua@northstar.example", "spf": "fail", "dkim": "none", "dmarc": "fail", "action": "quarantined", "subject": "Action required"}
+{"id": "EVT-0068", "ts": "2026-11-10T13:14:34+08:00", "source": "firewall", "action": "allow", "src_ip": "10.10.45.142", "dst_ip": "10.20.0.11", "dst_port": "3389"}
+{"id": "EVT-0069", "ts": "2026-11-10T13:17:14+08:00", "source": "dc", "event_id": "4624", "account": "f.aziz", "logon_type": "3", "host": "FS01"}
+{"id": "EVT-0070", "ts": "2026-11-10T13:22:14+08:00", "source": "email", "sender_domain": "paylinkasia.example", "recipient": "m.goh@northstar.example", "spf": "pass", "dkim": "pass", "dmarc": "pass", "action": "delivered", "subject": "Team meeting"}
+{"id": "EVT-0071", "ts": "2026-11-10T13:24:33+08:00", "source": "firewall", "action": "deny", "src_ip": "10.10.6.26", "dst_ip": "10.20.0.21", "dst_port": "1433"}
+{"id": "EVT-0072", "ts": "2026-11-10T13:29:39+08:00", "source": "dc", "event_id": "4624", "account": "f.aziz", "logon_type": "3", "host": "DC01"}
+{"id": "EVT-0073", "ts": "2026-11-10T13:40:12+08:00", "source": "vpn", "action": "login_failure", "user": "d.wong", "src_ip": "116.14.23.77", "result": "bad_password"}
+{"id": "EVT-0074", "ts": "2026-11-10T14:04:59+08:00", "source": "email", "sender_domain": "supplier-one.example", "recipient": "a.chua@northstar.example", "spf": "pass", "dkim": "pass", "dmarc": "pass", "action": "delivered", "subject": "Delivery manifest"}
+{"id": "EVT-0075", "ts": "2026-11-10T14:26:45+08:00", "source": "dc", "event_id": "4624", "account": "s.rahman", "logon_type": "3", "host": "FS01"}
+{"id": "EVT-0076", "ts": "2026-11-10T14:30:04+08:00", "source": "dc", "event_id": "4624", "account": "s.rahman", "logon_type": "3", "host": "ERPDB01"}
+{"id": "EVT-0077", "ts": "2026-11-10T15:22:10+08:00", "source": "email", "sender_domain": "northstar.example", "recipient": "a.chua@northstar.example", "spf": "fail", "dkim": "none", "dmarc": "fail", "action": "delivered", "subject": "Urgent: supplier bank details changed"}
+{"id": "EVT-0078", "ts": "2026-11-10T15:22:48+08:00", "source": "email", "sender_domain": "northstar.example", "recipient": "r.koh@northstar.example", "spf": "fail", "dkim": "none", "dmarc": "fail", "action": "delivered", "subject": "Urgent: supplier bank details changed"}
+{"id": "EVT-0079", "ts": "2026-11-10T15:38:40+08:00", "source": "email", "sender_domain": "paylinkasia.example", "recipient": "j.tan@northstar.example", "spf": "pass", "dkim": "pass", "dmarc": "pass", "action": "delivered", "subject": "Weekly settlement report"}
+{"id": "EVT-0080", "ts": "2026-11-10T16:05:45+08:00", "source": "email", "sender_domain": "supplier-one.example", "recipient": "k.selvam@northstar.example", "spf": "pass", "dkim": "pass", "dmarc": "pass", "action": "delivered", "subject": "Delivery manifest"}
+{"id": "EVT-0081", "ts": "2026-11-10T17:32:50+08:00", "source": "email", "sender_domain": "paylinkasia.example", "recipient": "d.wong@northstar.example", "spf": "pass", "dkim": "pass", "dmarc": "pass", "action": "delivered", "subject": "Delivery manifest"}

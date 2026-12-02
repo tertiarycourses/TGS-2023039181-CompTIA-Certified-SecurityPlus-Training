@@ -1,0 +1,25 @@
+vendor,month,metric,value
+PayLink Asia,2026-05,availability_pct,99.98
+PayLink Asia,2026-06,availability_pct,99.97
+PayLink Asia,2026-07,availability_pct,99.99
+PayLink Asia,2026-08,availability_pct,99.96
+PayLink Asia,2026-09,availability_pct,99.98
+PayLink Asia,2026-10,availability_pct,99.97
+Lumen AI,2026-05,availability_pct,99.8
+Lumen AI,2026-06,availability_pct,99.7
+Lumen AI,2026-07,availability_pct,99.9
+Lumen AI,2026-08,availability_pct,99.6
+Lumen AI,2026-09,availability_pct,99.8
+Lumen AI,2026-10,availability_pct,99.9
+SwiftShip Couriers,2026-05,on_time_delivery_pct,96.1
+SwiftShip Couriers,2026-06,on_time_delivery_pct,95.4
+SwiftShip Couriers,2026-07,on_time_delivery_pct,97.0
+SwiftShip Couriers,2026-08,on_time_delivery_pct,95.8
+SwiftShip Couriers,2026-09,on_time_delivery_pct,96.5
+SwiftShip Couriers,2026-10,on_time_delivery_pct,95.2
+ManagedSOC Partners,2026-05,p1_ack_minutes,12
+ManagedSOC Partners,2026-06,p1_ack_minutes,14
+ManagedSOC Partners,2026-07,p1_ack_minutes,22
+ManagedSOC Partners,2026-08,p1_ack_minutes,13
+ManagedSOC Partners,2026-09,p1_ack_minutes,11
+ManagedSOC Partners,2026-10,p1_ack_minutes,19

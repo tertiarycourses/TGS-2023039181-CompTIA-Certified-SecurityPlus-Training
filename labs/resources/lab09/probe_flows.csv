@@ -1,0 +1,7 @@
+probe_id,src_zone,dst_zone,service,policy,expected
+PR-01,GUEST_WIFI,POS,tcp/443,P1,deny
+PR-02,STORE,POS,tcp/22,P3,deny
+PR-03,VENDOR_VPN,DATA_CENTRE,tcp/3389,P5,deny
+PR-04,INTERNET,DATA_CENTRE,tcp/3389,P7,deny
+PR-05,WAREHOUSE_OT,INTERNET,tcp/443,P4,deny
+PR-06,DMZ_CLOUD,DATA_CENTRE,tcp/1433,P8,deny

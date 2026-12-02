@@ -1,0 +1,12 @@
+record_id,timestamp_sgt,host,event_id,account,logon_type,source_ip,detail
+WIN-5498,2026-11-14 01:00:03,WMS01,4624,NORTHSTAR\svc_wms,5,,Service logon for the WMS database service
+WIN-5501,2026-11-14 02:04:41,WMS01,4624,NORTHSTAR\convey.vendor,10,10.99.0.15,An account was successfully logged on (RemoteInteractive)
+WIN-5502,2026-11-14 02:04:41,WMS01,4672,NORTHSTAR\convey.vendor,,,Special privileges assigned to new logon (member of local Administrators)
+WIN-5510,2026-11-14 02:09:12,WMS01,4688,NORTHSTAR\convey.vendor,,,New process: C:\Windows\System32\whoami.exe /all
+WIN-5511,2026-11-14 02:10:03,WMS01,4688,NORTHSTAR\convey.vendor,,,"New process: C:\Windows\System32\net.exe group ""domain admins"" /domain"
+WIN-5512,2026-11-14 02:11:47,WMS01,4688,NORTHSTAR\convey.vendor,,,New process: C:\Windows\System32\nltest.exe /dclist:northstar
+WIN-5520,2026-11-14 02:26:30,WMS01,4720,NORTHSTAR\convey.vendor,,,A user account was created: WMS01\wmsupdate
+WIN-5521,2026-11-14 02:26:58,WMS01,4732,NORTHSTAR\convey.vendor,,,A member was added to a security-enabled local group: WMS01\wmsupdate -> Administrators
+WIN-5530,2026-11-14 02:33:09,WMS01,4688,NORTHSTAR\convey.vendor,,,New process: powershell.exe -NoProfile -EncodedCommand (command line truncated)
+WIN-5540,2026-11-14 03:38:02,WMS01,1102,NORTHSTAR\convey.vendor,,,The audit log was cleared
+WIN-5541,2026-11-14 03:41:49,WMS01,4634,NORTHSTAR\convey.vendor,10,,An account was logged off

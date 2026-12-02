@@ -1,0 +1,55 @@
+{
+  "_note": "FICTIONAL training data for Lab 4. Products, vendors and CVE numbers are invented; do not search for them or treat them as real vulnerabilities.",
+  "advisories": [
+    {
+      "id": "ADV-01",
+      "cve": "CVE-2026-990101",
+      "product": "NetGuard SSL VPN",
+      "versions_affected": "9.0.0 - 9.2.3",
+      "summary": "Authentication bypass in the web portal lets an unauthenticated remote attacker create a VPN session and run commands on the appliance.",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "exploited_in_wild": true,
+      "patch_available": "9.2.4"
+    },
+    {
+      "id": "ADV-02",
+      "cve": "CVE-2026-990102",
+      "product": "Windows Server",
+      "versions_affected": "2012 R2",
+      "summary": "Local privilege escalation in a print service lets a logged-on low-privileged user gain SYSTEM. The fix is released only to paid extended-update subscribers.",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "exploited_in_wild": false,
+      "patch_available": "extended-update subscribers only"
+    },
+    {
+      "id": "ADV-03",
+      "cve": "CVE-2026-990103",
+      "product": "ShopFront Commerce",
+      "versions_affected": "5.0.0 - 5.4.3",
+      "summary": "Stored cross-site scripting in product reviews: script in a review runs in the browser of any shopper who views the product page. Proof-of-concept code is public.",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "exploited_in_wild": false,
+      "patch_available": "5.4.4"
+    },
+    {
+      "id": "ADV-04",
+      "cve": "CVE-2026-990104",
+      "product": "ConveyLogic PLC firmware",
+      "versions_affected": "3.0 - 3.2",
+      "summary": "A crafted Modbus packet from the same network segment halts the controller until it is power-cycled. No authentication is required.",
+      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "exploited_in_wild": false,
+      "patch_available": "3.3 (requires a planned production stop)"
+    },
+    {
+      "id": "ADV-05",
+      "cve": "CVE-2026-990105",
+      "product": "MailCore Server",
+      "versions_affected": "8.0 - 8.4",
+      "summary": "Remote code execution in an on-premises mail server through a malformed attachment header.",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "exploited_in_wild": true,
+      "patch_available": "8.4.1"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "file_note": "Synthetic certificate details for training. Not a real certificate.",
+  "subject_cn": "*.northstar.example",
+  "subject_alt_names": ["*.northstar.example", "northstar.example"],
+  "issuer_cn": "Example Public TLS CA G2",
+  "serial": "3A:7F:22:91:0C:5E:18:44",
+  "not_before": "2026-03-01",
+  "not_after": "2027-03-31",
+  "public_key_algorithm": "RSA",
+  "key_bits": 2048,
+  "signature_algorithm": "sha256WithRSAEncryption",
+  "key_usage": ["digitalSignature", "keyEncipherment"],
+  "extended_key_usage": ["serverAuth"],
+  "chain": ["*.northstar.example", "Example Public TLS CA G2", "Example Public Root CA"],
+  "crl_distribution_point": "http://crl.example-ca.example/tlsg2.crl",
+  "ocsp_url": "http://ocsp.example-ca.example",
+  "ocsp_status": "good",
+  "ocsp_stapling": true,
+  "used_by": ["shop.northstar.example", "api.northstar.example"]
+}

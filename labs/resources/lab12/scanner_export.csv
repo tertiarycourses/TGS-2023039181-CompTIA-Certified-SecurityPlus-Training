@@ -1,0 +1,17 @@
+finding_id,host,ip,port,cve,title,cvss_base,cvss_vector,exploit_available,known_exploited,first_seen,detection_method
+V-001,DC01,10.20.0.11,445,CVE-2020-1472,Netlogon elevation of privilege (Zerologon),10.0,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H,yes,yes,2026-11-02,credentialed
+V-002,DC01,10.20.0.11,445,CVE-2021-34527,Windows Print Spooler remote code execution (PrintNightmare),8.8,CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H,yes,yes,2026-11-02,credentialed
+V-003,FS01,10.20.0.21,445,-,SMB version 1 protocol enabled,5.3,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N,no,no,2026-11-02,credentialed
+V-004,ERPDB01,10.20.0.31,1433,-,TLS 1.0 protocol enabled on database listener,4.3,CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N,no,no,2026-11-02,network
+V-005,ERPDB01,10.20.0.31,445,-,SMB signing not required,5.3,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N,yes,no,2026-11-02,network
+V-006,WMS01,10.20.0.41,443,CVE-2021-44228,Apache Log4j remote code execution (Log4Shell) - version inferred from file name,10.0,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H,yes,yes,2026-11-02,network-banner
+V-007,WMS01,10.20.0.41,3389,-,RDP Network Level Authentication not required,4.8,CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N,no,no,2026-11-02,network
+V-008,BKP01,10.20.0.51,9401,CVE-2023-27532,Backup service credential disclosure via unauthenticated API,7.5,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N,yes,yes,2026-11-02,credentialed
+V-009,LEGACY01,10.20.0.61,-,-,Unsupported Windows operating system (end of life),10.0,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H,no,no,2026-11-02,credentialed
+V-010,LEGACY01,10.20.0.61,445,CVE-2017-0144,SMBv1 remote code execution (EternalBlue),8.1,CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H,yes,yes,2026-11-02,credentialed
+V-011,shop-web,cloud,443,CVE-2021-41773,Web server path traversal and file disclosure,7.5,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N,yes,yes,2026-11-02,network
+V-012,shop-web,cloud,443,CVE-2020-11022,Outdated JavaScript library allows cross-site scripting,6.1,CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N,yes,no,2026-11-02,network
+V-013,starrewards-api,cloud,22,CVE-2024-6387,OpenSSH server race condition remote code execution,8.1,CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H,yes,no,2026-11-02,network
+V-014,starrewards-api,cloud,443,-,TLS 1.0 protocol enabled,3.7,CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N,no,no,2026-11-02,network
+V-015,shop-web,cloud,443,-,HTTP Strict Transport Security header missing,3.1,CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N,no,no,2026-11-02,network
+V-016,FS01,10.20.0.21,3389,-,Self-signed certificate on RDP listener,6.5,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N,no,no,2026-11-02,network

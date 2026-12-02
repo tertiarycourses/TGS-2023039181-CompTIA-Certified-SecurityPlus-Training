@@ -1,0 +1,4 @@
+{
+  "file_note": "Synthetic trust store for training: the root CAs a Northstar browser trusts.",
+  "trusted_roots": ["Example Public Root CA", "Example Global Root R3"]
+}

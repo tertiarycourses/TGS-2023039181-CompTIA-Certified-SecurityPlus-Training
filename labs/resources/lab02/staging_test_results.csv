@@ -1,0 +1,9 @@
+test_id,date,test,expected,result,notes
+TC-01,2026-11-18,Guest client joins NS-GUEST on staging VLAN 250,Address leased from 172.16.50.0/24 by the firewall guest DHCP scope,PASS,Lease received in 2 seconds
+TC-02,2026-11-18,Guest client browses an external HTTPS site,tcp/443 to the internet allowed,PASS,
+TC-03,2026-11-18,Guest client connects to a head office host 10.10.20.15 on tcp/445,Blocked and logged,PASS,Deny hit seen in firewall log
+TC-04,2026-11-18,Guest client connects to a store address 10.20.7.10 on tcp/443,Blocked and logged,PASS,
+TC-05,2026-11-18,Guest client queries DC01 on udp/53,Blocked; guest uses an external resolver instead,PASS,External resolver answered
+TC-06,2026-11-18,Captive portal loads after the WLC01 portal service restart,Terms page served over HTTPS,FAIL,Portal certificate still bound to old address 10.10.200.2
+TC-06R,2026-11-19,Retest of TC-06 after re-binding the portal certificate to 172.16.50.2,Terms page served over HTTPS,PASS,Fix added to the implementation steps
+TC-07,2026-11-19,Backout rehearsal: restore saved WLC01 and CORE-SW1 configs,Guest SSID back on VLAN 200 within 15 minutes,PASS,Backout completed in 12 minutes

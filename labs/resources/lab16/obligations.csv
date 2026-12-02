@@ -1,0 +1,14 @@
+obligation_id,framework,reference,obligation
+PCI-01,PCI DSS,Requirement 1,Install and maintain network security controls between the cardholder data environment and other networks.
+PCI-02,PCI DSS,Requirement 8.4,Use MFA for all non-console access into the cardholder data environment and for all remote network access that could reach it.
+PCI-03,PCI DSS,Requirement 10,Log and monitor all access to system components and cardholder data and review the logs to detect anomalies.
+PCI-04,PCI DSS,Requirement 11.4,Perform internal and external penetration testing at least once every 12 months and after significant changes.
+PCI-05,PCI DSS,Requirement 12.8,"Keep a list of third-party service providers, written agreements on their security responsibilities, and monitor their compliance status at least once every 12 months."
+PCI-06,PCI DSS,Requirement 12.10,Maintain an incident response plan and review and test it at least once every 12 months.
+PCI-07,PCI DSS,Requirement 12.6,"Run a security awareness programme on hire and at least once every 12 months, covering phishing and social engineering."
+SG-01,PDPA (Singapore),Protection Obligation,Make reasonable security arrangements to protect personal data in the organisation's possession or under its control.
+SG-02,PDPA (Singapore),Retention Limitation Obligation,Stop retaining personal data when it no longer serves its purpose and is not needed for legal or business reasons.
+SG-03,PDPA (Singapore),Data Breach Notification Obligation,"Assess suspected data breaches promptly and notify the PDPC, and affected individuals where required, within 3 calendar days of determining that a breach is notifiable."
+SG-04,PDPA (Singapore),Access and Correction Obligations,Give individuals access to their personal data on request and correct errors in it.
+SG-05,PDPA (Singapore),Transfer Limitation Obligation,Ensure personal data transferred outside Singapore receives a standard of protection comparable to the PDPA.
+MY-01,PDPA 2010 (Malaysia),Security Principle,"Take practical steps to protect personal data from loss, misuse, unauthorised access, modification or disclosure."

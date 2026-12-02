@@ -1,0 +1,2 @@
+rule_id,action,src_zone,dst_zone,service,justification
+R99,deny,any,any,any,Default deny - log and drop everything not allowed above

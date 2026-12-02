@@ -1,0 +1,15 @@
+event_id,timestamp_utc,user,src_ip,event,assigned_ip,detail
+VPN-0101,2026-11-03T02:05:12Z,convey.vendor,203.0.113.10,auth_success,,password only - no MFA on this account
+VPN-0102,2026-11-03T02:05:13Z,convey.vendor,203.0.113.10,session_start,10.99.0.12,
+VPN-0103,2026-11-03T03:40:27Z,convey.vendor,203.0.113.10,session_end,10.99.0.12,duration 01:35:14
+VPN-0104,2026-11-05T01:30:02Z,convey.vendor,203.0.113.10,auth_success,,password only - no MFA on this account
+VPN-0105,2026-11-05T01:30:03Z,convey.vendor,203.0.113.10,session_start,10.99.0.12,
+VPN-0106,2026-11-05T04:10:44Z,convey.vendor,203.0.113.10,session_end,10.99.0.12,duration 02:40:41
+VPN-0107,2026-11-12T01:12:09Z,j.tan,116.14.20.54,auth_success,,password + MFA push approved
+VPN-0108,2026-11-12T01:12:10Z,j.tan,116.14.20.54,session_start,10.99.1.20,
+VPN-0109,2026-11-12T10:02:31Z,j.tan,116.14.20.54,session_end,10.99.1.20,duration 08:50:21
+VPN-0110,2026-11-13T17:58:40Z,convey.vendor,198.51.100.23,auth_failure,,bad password
+VPN-0111,2026-11-13T18:02:11Z,convey.vendor,198.51.100.23,auth_success,,password only - no MFA on this account
+VPN-0112,2026-11-13T18:02:12Z,convey.vendor,198.51.100.23,session_start,10.99.0.15,
+VPN-0113,2026-11-13T19:41:50Z,convey.vendor,198.51.100.23,session_end,10.99.0.15,"duration 01:39:38; 412 MB received from client, 9 MB sent"
+VPN-0114,2026-11-14T01:15:00Z,f.aziz,116.14.21.31,auth_success,,password + MFA push approved

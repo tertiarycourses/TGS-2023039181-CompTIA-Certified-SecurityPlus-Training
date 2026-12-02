@@ -1,0 +1,6 @@
+vendor,service,agreements,right_to_audit,breach_notice_hours,slo_metric,slo_target,slo_direction,attestation,attestation_valid_to,contract_note
+PayLink Asia,Card payment processing,MSA; SLA; NDA,yes,24,availability_pct,99.95,min,PCI DSS attestation of compliance (service provider),2027-03-31,"Right to audit limited to receiving the annual PCI DSS attestation and summary report."
+ConveyTech Automation,Warehouse conveyor PLC integration and support,MSA; SOW,no,,,,,none,,"MSA signed 2019 for conveyor installation; SOW covers installation and remote support 'as required'. No security schedule."
+Lumen AI,Hosted LLM for StarHelp,MSA; SLA; NDA,no,72,availability_pct,99.5,min,SOC 2 Type II report; ISO/IEC 27001 certificate,2027-01-31,"Standard online terms accepted as the MSA; customer chat text retained for 30 days for abuse monitoring."
+SwiftShip Couriers,Last-mile delivery,MSA; SLA,unknown,,on_time_delivery_pct,95,min,none,,"Contract file incomplete: audit clause pages not found in the procurement system."
+ManagedSOC Partners,Out-of-hours alert monitoring,MSA; SOW; SLA; NDA,yes,24,p1_ack_minutes,15,max,ISO/IEC 27001 certificate,2026-12-31,"SLA service credits apply when P1 alerts are not acknowledged within the SLO."

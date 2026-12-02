@@ -1,0 +1,4 @@
+finding_id,resource,host,rule,severity,first_seen,detail
+C-01,storage/northstar-backup-bucket,cloud-backup-bucket,Object storage allows public read access,critical,2026-11-03,Bucket policy grants read to all users; holds nightly backup copies
+C-02,network/sg-shop-web,shop-web,Security group allows SSH (22) from 0.0.0.0/0,high,2026-11-03,Rule added by hand in the console; not in the infrastructure-as-code template
+C-03,database/customer-db-snapshot-0412,customer-db,Managed database snapshot is not encrypted,medium,2026-11-03,Manual snapshot taken during a migration test

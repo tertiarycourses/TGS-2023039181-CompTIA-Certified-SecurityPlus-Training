@@ -1,0 +1,16 @@
+role_or_account,allowed_entitlements,conditions
+CISO,m365-user;siem-read;grc-tool,
+IT Infrastructure Manager,m365-user;itsm-agent;Domain Admins;cloud-tenant-admin,Privileged rights only on a separate admin account with MFA
+Security Operations Lead,m365-user;siem-admin;edr-admin,
+Finance Clerk,m365-user;erp-finance-clerk,
+Finance Approver,m365-user;erp-finance-approver,Separation of duties: never together with erp-finance-clerk
+Marketing Executive,m365-user;marketing-cms,
+Store Supervisor,m365-user;pos-backoffice,
+E-commerce Product Owner,m365-user;ecommerce-console-admin,
+Warehouse Operations Manager,m365-user;wms-supervisor,
+svc_backup,backup-operator,Service accounts must not log on interactively
+svc_wms,wms-db-owner,Service accounts must not log on interactively
+convey.vendor,vpn-vendor;wms-remote-support,Named individual accounts with MFA; access enabled only for approved maintenance windows
+msoc.analyst,siem-read,
+breakglass01,Domain Admins;cloud-tenant-admin,Emergency use only; credentials sealed; every use alerts the SOC and is reviewed
+WMS01\Administrator,local-admin,Password unique per server and rotated automatically

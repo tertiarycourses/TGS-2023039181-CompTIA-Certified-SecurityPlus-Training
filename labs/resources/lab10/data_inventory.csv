@@ -1,0 +1,10 @@
+dataset_id,dataset,where_it_lives,description,source
+DS-01,Cardholder data (payment tokens),"POS terminals, PayLink Asia","Card numbers go from POS terminals and the website payment page to PayLink Asia; Northstar does not store full card numbers and keeps only payment tokens against orders",scenario_brief: Data
+DS-02,Customer accounts,Cloud managed database (db-starrewards),"About 1.2 million customers: names, emails, phone numbers, addresses, order history and loyalty points. About 4,000 StarRewards members are aged 13-17 and joined with parental consent (synthetic detail)",scenario_brief: Data + lab10
+DS-03,Employee records,"HR SaaS, FS01","NRIC numbers, salaries and bank details for about 900 staff. HR also scans medical certificates for sick leave (synthetic detail)",scenario_brief: Data + lab10
+DS-04,Supplier and pricing data,ERPDB01,"Supplier terms, cost prices, margins and promotion plans; commercially sensitive",scenario_brief: Data
+DS-05,CCTV footage,Store recorders,"Video of customers and staff in the 24 stores, kept 30 days",scenario_brief: Data
+DS-06,Backups,BKP01 + a cloud storage bucket (bucket-backup),"Nightly copies of data centre servers and cloud data; they contain copies of DS-02 to DS-04 and DS-09",scenario_brief: Data
+DS-07,Product catalogue,Website (shop.northstar.example),"Published product descriptions, images and shelf prices",lab10
+DS-08,StarHelp chat transcripts,Cloud tenancy logs; sent to Lumen AI,"Customer chat text with the StarHelp assistant; customers often type order numbers, names and delivery addresses (synthetic detail)",scenario_brief: Cloud and SaaS + lab10
+DS-09,Contracts and legal files,FS01,"Signed vendor contracts, including ConveyTech and SwiftShip, and files under legal hold for a supplier dispute (synthetic detail)",lab10

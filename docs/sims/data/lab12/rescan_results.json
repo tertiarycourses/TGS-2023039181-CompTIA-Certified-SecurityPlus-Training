@@ -1,0 +1,17 @@
+{
+  "rescan_date": "2026-11-16",
+  "note": "Validation rescans after the first remediation week. Fictional. Findings not listed were not remediated yet and still show as present.",
+  "results": {
+    "V-001": {"status": "verified-fixed", "detail": "Netlogon secure channel enforcement confirmed; vulnerability no longer detected"},
+    "V-002": {"status": "verified-fixed", "detail": "Print spooler service disabled on DC01; check no longer applicable"},
+    "V-006": {"status": "false-positive", "detail": "Credentialed scan reads the library manifest: version 2.17.1 is installed; the old file name was a renamed copy"},
+    "V-008": {"status": "still-open", "detail": "Backup service still reports the vulnerable build - the update job failed on 2026-11-12"},
+    "V-009": {"status": "still-open", "detail": "Operating system still end of life"},
+    "V-010": {"status": "still-open", "detail": "SMBv1 still enabled; patch not applied"},
+    "V-011": {"status": "verified-fixed", "detail": "Web server upgraded; path traversal request now returns 403"},
+    "V-013": {"status": "verified-fixed", "detail": "SSH removed from the container image; port 22 closed"},
+    "C-01": {"status": "verified-fixed", "detail": "Bucket policy now denies public read; CSPM rule passes"},
+    "C-02": {"status": "still-open", "detail": "Security group still allows 0.0.0.0/0 on port 22"},
+    "PT-02": {"status": "still-open", "detail": "Fix scheduled for the 2026-11-24 release; retest pending"}
+  }
+}

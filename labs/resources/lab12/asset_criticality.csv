@@ -1,0 +1,11 @@
+host,criticality,exposure,pci_scope,data_held
+DC01,critical,internal,no,Directory and credentials for every system
+FS01,high,internal,no,Employee records including NRIC numbers and bank details
+ERPDB01,critical,internal,no,Supplier and pricing data
+WMS01,high,internal,no,Warehouse orders and stock
+BKP01,critical,internal,no,Backup copies of every server
+LEGACY01,medium,internal,no,Old store-pricing application
+shop-web,critical,internet,yes,E-commerce site including the payment page hand-off to PayLink Asia
+starrewards-api,high,internet,no,Loyalty accounts and order status
+customer-db,critical,internal,no,About 1.2 million customer accounts
+cloud-backup-bucket,high,internet,no,Off-site copies of nightly backups

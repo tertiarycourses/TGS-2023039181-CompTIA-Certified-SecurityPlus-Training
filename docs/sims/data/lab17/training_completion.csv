@@ -1,0 +1,9 @@
+department,headcount,onboarding_complete,annual_refresher_complete,refresher_overdue
+Finance,40,38,24,16
+Procurement,15,15,12,3
+HR,15,15,14,1
+IT,45,44,40,5
+E-commerce and Marketing,60,57,51,9
+Head office other,175,160,122,53
+Stores,400,330,220,180
+Warehouse,150,118,75,75

@@ -1,0 +1,12 @@
+asset,role,product,version,exposure,owner
+VPNGW01,Remote access gateway for staff and the ConveyTech vendor account,NetGuard SSL VPN,9.2.1,internet,Jason Tan
+DC01,Domain controller,Windows Server,2019,internal,Jason Tan
+DC02,Domain controller,Windows Server,2019,internal,Jason Tan
+FS01,File server (employee records),Windows Server,2019,internal,Jason Tan
+ERPDB01,ERP database server,Windows Server,2016,internal,Jason Tan
+WMS01,Warehouse management system server,Windows Server,2019,internal,Kumar Selvam
+LEGACY01,Old store-pricing application server,Windows Server,2012 R2,internal,Jason Tan
+BKP01,Backup server,Windows Server,2019,internal,Jason Tan
+SHOP-WEB,E-commerce website shop.northstar.example (cloud containers behind the WAF),ShopFront Commerce,5.4.2,internet,Daniel Wong
+PLC-GW01,Warehouse conveyor PLC gateway (managed by ConveyTech),ConveyLogic PLC firmware,3.1,internal (vendor VPN),Kumar Selvam
+EMAIL,Staff email (SaaS productivity suite - no on-premises mail server),SaaS productivity suite,vendor-managed,internet,Jason Tan

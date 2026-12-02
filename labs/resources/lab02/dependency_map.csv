@@ -1,0 +1,11 @@
+dep_id,consumer,provider,what_flows,current_path
+DEP-01,Guest Wi-Fi clients,DC01 DHCP service,Guest IP address leases for 10.10.200.0/22,NS-GUEST VLAN 200 -> CORE-SW1 -> DC01
+DEP-02,Guest Wi-Fi clients,DC01 and DC02 DNS,Name resolution for guest devices,NS-GUEST VLAN 200 -> CORE-SW1 -> DC01/DC02
+DEP-03,Guest Wi-Fi clients,WLC01 captive portal web service,Visitor terms-of-use page before internet access,NS-GUEST VLAN 200 -> WLC01 portal (HTTPS certificate bound to 10.10.200.2)
+DEP-04,Visitors in the boardroom,Boardroom display 10.10.40.20,Screen casting from visitor laptops,NS-GUEST VLAN 200 -> CORE-SW1 -> VLAN 40
+DEP-05,SOC analysts,SIEM,Firewall logs from FW-DC cluster including any new guest interface rules,FW-DC cluster -> SIEM
+DEP-06,Store POS terminals,PayLink Asia,Card transactions,Store VLAN -> store router -> PayLink Asia
+DEP-07,Store PCs,LEGACY01 store-pricing application,Nightly price files,Store VLAN -> site-to-site VPN -> data centre -> LEGACY01
+DEP-08,Staff Wi-Fi clients,DC01 Wi-Fi authentication,Staff Wi-Fi sign-in,NS-STAFF VLAN 100 -> CORE-SW1 -> DC01
+DEP-09,BKP01,FS01,Nightly backup of file shares,Data centre server VLAN -> BKP01
+DEP-10,Finance users,ERPDB01,ERP queries,Head office VLAN 10 -> CORE-SW1 -> FW-DC cluster -> ERPDB01

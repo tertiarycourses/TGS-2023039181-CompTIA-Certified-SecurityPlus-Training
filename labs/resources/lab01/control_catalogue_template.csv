@@ -1,0 +1,13 @@
+control_id,control_name,implementation,category,control_type,cia_goal,status,owner,linked_control,evidence_source
+CTL-01,Next-generation firewall cluster,"One next-generation firewall cluster at the data centre filtering traffic at the perimeter",,,,,,,
+CTL-02,Web application firewall,"WAF in front of the e-commerce site shop.northstar.example",,,,,,,
+CTL-03,Email security gateway,"Email security gateway filtering staff email for phishing and malicious content",,,,,,,
+CTL-04,MFA for SaaS administrators,"MFA enforced for administrators on the SaaS productivity suite; not yet enforced for all staff",,,,,,,
+CTL-05,SIEM log collection,"SIEM collects firewall, domain controller, VPN and email gateway logs; cloud, WAF and POS logs not yet onboarded",,,,,,,
+CTL-06,Endpoint detection and response,"EDR covers laptops and servers but not POS terminals or LEGACY01",,,,,,,
+CTL-07,Store CCTV,"CCTV in each store on the store VLAN; footage kept 30 days on store recorders",,,,,,,
+CTL-08,Nightly backups,"Nightly backups to BKP01 and a cloud storage bucket; restores not tested in 14 months",,,,,,,
+CTL-09,Out-of-hours alert monitoring,"ManagedSOC Partners monitors alerts out of hours with read access to the SIEM",,,,,,,
+CTL-10,ConveyTech vendor VPN account,"Persistent vendor VPN account with a shared password used by ConveyTech Automation to reach the warehouse PLCs",,,,,,,
+CTL-11,Separate staff and guest Wi-Fi,"Staff Wi-Fi and guest Wi-Fi are separate SSIDs at head office, but guest Wi-Fi routes to the same core switch",,,,,,,
+CTL-12,Incident response plan,"Incident response plan written in 2023 and never exercised",,,,,,,

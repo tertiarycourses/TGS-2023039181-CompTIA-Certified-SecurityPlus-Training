@@ -1,0 +1,37 @@
+{
+  "_note": "Fictional. What the cloud console reports is actually deployed today in the same tenancy.",
+  "tenancy": "northstar-prod",
+  "exported": "2026-11-18T09:00:00+08:00",
+  "resources": {
+    "bucket-backup": {
+      "type": "storage_bucket",
+      "region": "ap-southeast-1 (Singapore)",
+      "public_access": false,
+      "versioning": true,
+      "object_lock": false,
+      "encryption": "provider-managed key"
+    },
+    "db-starrewards": {
+      "type": "managed_database",
+      "region": "ap-southeast-1 (Singapore)",
+      "encryption_at_rest": true,
+      "public_endpoint": false,
+      "read_replica_regions": ["us-west-2 (Oregon)"]
+    },
+    "log-flow": {
+      "type": "flow_logs",
+      "enabled": false,
+      "destination": "siem-forwarder"
+    },
+    "sg-web": {
+      "type": "security_group",
+      "ingress": ["tcp/443 from waf", "tcp/3389 from 0.0.0.0/0"]
+    },
+    "vm-tmp-debug": {
+      "type": "virtual_machine",
+      "region": "ap-southeast-1 (Singapore)",
+      "public_ip": true,
+      "created_by": "console (manual)"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+account,display_name,account_type,privilege_scope,department,entitlements,mfa,last_logon,status,notes
+h.lee,Hannah Lee,user,-,Security,m365-user;siem-read;grc-tool,yes,2026-11-10,enabled,
+adm.jtan,Jason Tan (admin),privileged,global,IT Infrastructure,Domain Admins;cloud-tenant-admin,yes,2026-11-10,enabled,Separate administrator account used only for admin tasks
+j.tan,Jason Tan,user,-,IT Infrastructure,m365-user;itsm-agent,yes,2026-11-10,enabled,
+f.aziz,Farah Aziz,user,-,Security Operations,m365-user;siem-admin;edr-admin,yes,2026-11-10,enabled,
+c.ng,Clara Ng,user,-,Finance,m365-user;erp-finance-clerk,no,2026-10-15,enabled,
+r.koh,Ryan Koh,user,-,Marketing,m365-user;erp-finance-approver;marketing-cms,no,2026-11-09,enabled,Transferred from Finance on 2026-09-01
+a.chua,Alicia Chua,user,-,Finance,m365-user;erp-finance-clerk,no,2026-11-10,enabled,
+t.yeo,Teresa Yeo,user,-,Store Operations,m365-user;pos-backoffice,no,2026-04-20,enabled,
+d.wong,Daniel Wong,user,-,E-commerce,m365-user;ecommerce-console-admin,yes,2026-11-10,enabled,
+k.selvam,Kumar Selvam,user,-,Warehouse,m365-user;wms-supervisor,no,2026-11-10,enabled,
+svc_backup,Backup service,service,global,IT Infrastructure,Domain Admins;backup-operator;interactive-logon,n/a,2026-11-10,enabled,Password last changed 2022-06-01
+svc_wms,WMS database service,service,local,Warehouse,wms-db-owner,n/a,2026-11-10,enabled,Logon as a service only
+convey.vendor,ConveyTech Automation,third-party,local,External - ConveyTech,vpn-vendor;wms-local-admin,no,2026-11-05,enabled,One password shared by all ConveyTech engineers; never expires
+msoc.analyst,ManagedSOC Partners,third-party,-,External - ManagedSOC,siem-read,yes,2026-11-10,enabled,Named analysts sign in through their own federated SSO
+breakglass01,Emergency access,emergency,global,IT Infrastructure,Domain Admins;cloud-tenant-admin,hard-token,2026-03-02,enabled,Credentials and token sealed in the CISO safe; last used in the March recovery test
+WMS01\Administrator,WMS01 local administrator,privileged,local,Warehouse,local-admin,no,2026-11-05,enabled,Same password as the ERPDB01 local administrator

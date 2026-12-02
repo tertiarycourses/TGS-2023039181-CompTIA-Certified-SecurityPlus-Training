@@ -1,107 +1,69 @@
-# CompTIA Security+ Certification (SY0-701) — Lab Index
+# CompTIA Security+ Certification (SY0-801 V8) — Hands-On Labs
 
-**52 hands-on labs**, numbered in the official SY0-701 order: Domain → Objective → Lab. Every exam objective has at least one lab.
+17 labs across 5 topics · 5 days · 37.5 instructional hours · 40 clock hours including tea breaks · 18 hours 10 minutes hands-on labs
 
-All labs run on the free **Killercoda Ubuntu Playground**: **https://killercoda.com/playgrounds/scenario/ubuntu**
+Work through the labs in order — each one builds on the artifacts you produced in the labs before it.
 
-Each lab is a self-contained folder:
+Every lab has a browser simulation on the **[Lab Simulator](https://tertiarycourses.github.io/TGS-2023039181-CompTIA-Certified-SecurityPlus-Training/)**: answer an exam-style question, watch the trap, then run the fix. Do it before the full lab.
 
-| File | Purpose |
+
+## Rejoin Path
+
+If you join after Lab 1 or resume after a gap, do not skip the connected inputs. Reconstruct and verify the smallest baseline below before starting the target lab. The supplied starter files reduce setup time but do not replace the required checks.
+
+| Rejoin point | Minimum verified baseline |
 |---|---|
-| `README.md` | Full step-by-step instructions, troubleshooting, challenge and exam tips |
-| `INSTRUCTIONS.md` | Quick start |
-| `checklist.md` | Completion checklist |
-| `scripts/run.sh` | Every command block assembled into one script |
-| `lab-NN-slug.pdf` | Printable copy |
+| Before Lab 4 | Your pack needs 01-controls/, 02-change-management/ and 03-cryptography/. If you missed Labs 1-3, ask the trainer for the reference copies and place them in labs/work/northstar-security-pack/. |
+| Before Lab 8 | The architecture labs use the threat profile and attack-surface work in 04-threat-landscape/ to 07-ai-threats/. Rejoin with the trainer's reference copies of those folders. |
+| Before Lab 11 | Security operations labs build on the network zones, data classification and recovery targets in 08-architecture-models/ to 10-data-protection-resilience/. Copy the reference folders if yours are incomplete. |
+| Before Lab 15 | Governance and risk work reads the vulnerability, monitoring, identity and incident evidence in 11-hardening-assets/ to 14-incident-response/. Confirm those folders exist before you start. |
+| Before Lab 17 | The capstone integrates folders 01-16. List any missing folder in your board report as an open gap rather than inventing its content. |
 
-## Domain 1 — General Security Concepts (12%)
+## Topic 1 — General Security Concepts
 
-| Lab | Objective | Title | Tools | Time |
-|---|---|---|---|---|
-| 1 | 1.1 Types of Security Controls | [Security Controls Categorization](lab-01-security-controls/README.md) | iptables, auditd, ausearch, sshd, sha256sum, column | ~35 min |
-| 2 | 1.2 Fundamental Security Concepts | [CIA Triad and AAA on Linux](lab-02-cia-aaa/README.md) | chmod, sha256sum, systemd, chpasswd, openssl passwd, ssh-keygen, sudo, journalctl | ~35 min |
-| 3 | 1.2 Fundamental Security Concepts | [Deception: Honeypots, Honeyfiles and Honeytokens](lab-03-deception-honeypots/README.md) | python3, netcat, auditd, inotifywait, ip netns, curl | ~35 min |
-| 4 | 1.3 Change Management | [Change Management with Version-Controlled Configuration](lab-04-change-management/README.md) | etckeeper, git, nginx, curl, systemctl | ~45 min |
-| 5 | 1.4 Cryptographic Solutions | [Hashing, Salting, and Digital Signatures](lab-05-hashing-signatures/README.md) | sha256sum, openssl passwd, openssl kdf, openssl dgst, openssl genpkey, chpasswd | ~45 min |
-| 6 | 1.4 Cryptographic Solutions | [Symmetric vs. Asymmetric Encryption and Key Exchange](lab-06-symmetric-asymmetric/README.md) | openssl enc, openssl speed, openssl pkeyutl, gnupg, od | ~25 min |
-| 7 | 1.4 Cryptographic Solutions | [PKI: Build Your Own Certificate Authority](lab-07-pki-ca/README.md) | openssl req, openssl ca, openssl verify, openssl ocsp, openssl crl, update-ca-certificates | ~35 min |
+| # | Lab | Simulator | Tools | You Build |
+|---|-----|-----------|-------|-----------|
+| 1 | [Catalogue Northstar's Security Controls by Category and Type](lab-01-catalogue-northstar-s-security-controls-by-category-and-type.md) | [Simulate](https://tertiarycourses.github.io/TGS-2023039181-CompTIA-Certified-SecurityPlus-Training/lab.html?n=1) | Python 3.10+, labs/resources/lab01 (pack_index.py, check_lab01.py, CSV template), scenario_brief.md, a text editor | northstar-security-pack/ with README.md (the evidence index) and 01-controls/ containing control_catalogue.csv and control_notes.md |
+| 2 | [Write a CAB-Ready Change Request to Segment Guest Wi-Fi](lab-02-write-a-cab-ready-change-request-to-segment-guest-wi-fi.md) | [Simulate](https://tertiarycourses.github.io/TGS-2023039181-CompTIA-Certified-SecurityPlus-Training/lab.html?n=2) | Python 3.10+, labs/resources/lab02 (cr_tool.py, check_lab02.py, CSV inputs, SOP, template), a text editor | 02-change-management/change_request.md in the evidence pack, with the Lab 2 row added to the pack README.md index |
+| 3 | [Prove Integrity and Trust in the Nightly Price-File Transfer](lab-03-prove-integrity-and-trust-in-the-nightly-price-file-transfer.md) | [Simulate](https://tertiarycourses.github.io/TGS-2023039181-CompTIA-Certified-SecurityPlus-Training/lab.html?n=3) | Python 3.10+ standard library (hashlib, hmac, secrets), labs/resources/lab03 (crypto_tool.py, check_lab03.py, synthetic files) | 03-cryptography/crypto_evidence.md in the evidence pack, with the Lab 3 row added to the pack README.md index |
 
-## Domain 2 — Threats, Vulnerabilities & Mitigations (22%)
+## Topic 2 — Threats, Vulnerabilities, and Attacks
 
-| Lab | Objective | Title | Tools | Time |
-|---|---|---|---|---|
-| 8 | 2.1 Threat Actors & Motivations | [Threat Actors & the MITRE ATT&CK Framework](lab-08-threat-actors-mitre-attack/README.md) | jq, curl | ~20 min |
-| 9 | 2.2 Threat Vectors & Attack Surfaces | [Phishing Email Analysis (SPF / DKIM / DMARC)](lab-09-phishing-email-analysis/README.md) | dnsutils, dig, swaks | ~25 min |
-| 10 | 2.3 Types of Vulnerabilities | [SQL Injection (SQLi)](lab-10-sql-injection/README.md) | sqlite3, php-cli, php-sqlite3, curl | ~20 min |
-| 11 | 2.3 Types of Vulnerabilities | [Cross-Site Scripting (XSS)](lab-11-xss/README.md) | php-cli, curl | ~15 min |
-| 12 | 2.3 Types of Vulnerabilities | [Memory Vulnerabilities & Exploit Mitigations](lab-12-memory-vulnerabilities/README.md) | gcc, gdb | ~25 min |
-| 13 | 2.4 Indicators of Malicious Activity | [Password Attacks: Spraying & Brute Force](lab-13-password-attacks/README.md) | hydra, john, openssh-server | ~30 min |
-| 14 | 2.4 Indicators of Malicious Activity | [Malware Static Analysis & Linux IOC Hunting](lab-14-malware-static-analysis/README.md) | file, binutils, yara, procps, net-tools | ~30 min |
-| 15 | 2.4 Indicators of Malicious Activity | [DoS Simulation and Detection](lab-15-dos-detection/README.md) | hping3, nginx, iptables | ~30 min |
-| 16 | 2.5 Mitigation Techniques | [Linux Hardening Baseline with Lynis](lab-16-linux-hardening/README.md) | lynis, unattended-upgrades | ~55 min |
+| # | Lab | Simulator | Tools | You Build |
+|---|-----|-----------|-------|-----------|
+| 4 | [Build Northstar's Threat Profile from Intelligence and Advisories](lab-04-build-northstar-s-threat-profile-from-intelligence-and-advisories.md) | [Simulate](https://tertiarycourses.github.io/TGS-2023039181-CompTIA-Certified-SecurityPlus-Training/lab.html?n=4) | Python 3.10+, text editor, threat_kit.py, cvss_calc.py, threat_intel_notes.md, advisories.json, estate_software.csv, check_lab04.py | 04-threat-landscape/threat_profile.md: sources, life cycle, actors, vectors, CVSS-scored advisories, likelihood x impact ranking, top three threats |
+| 5 | [Map Northstar's Attack Surface and Vulnerability Types](lab-05-map-northstar-s-attack-surface-and-vulnerability-types.md) | [Simulate](https://tertiarycourses.github.io/TGS-2023039181-CompTIA-Certified-SecurityPlus-Training/lab.html?n=5) | Python 3.10+, text editor or spreadsheet saved as CSV, surface_scan.py, discovery_export.json, check_lab05.py | 05-attack-surface/ containing attack_surface_register.csv (23 classified, scored and owned observations) and surface_summary.md |
+| 6 | [Analyse Indicators of the Phishing Incident and Credential Attacks](lab-06-analyse-indicators-of-the-phishing-incident-and-credential-attacks.md) | [Simulate](https://tertiarycourses.github.io/TGS-2023039181-CompTIA-Certified-SecurityPlus-Training/lab.html?n=6) | Python 3.10+, text editor, log_query.py, findings_kit.py, five synthetic logs in labs/resources/lab06, check_lab06.py | 06-malicious-indicators/indicator_findings.md: summary, timeline, IoC table, VPN and web analysis, attack classification, detections and limitations |
+| 7 | [Review StarHelp for AI Threats with a Local Deterministic Mock](lab-07-review-starhelp-for-ai-threats-with-a-local-deterministic-mock.md) | [Simulate](https://tertiarycourses.github.io/TGS-2023039181-CompTIA-Certified-SecurityPlus-Training/lab.html?n=7) | Python 3.10+, text editor, starhelp_mock.py, starhelp_config.json, approved AI assistant (synthetic data only), check_lab07.py | 07-ai-threats/ai_threat_review.md: scope, findings for 11 probes with evidence references, analysis sections, recommendations and limitations |
 
-## Domain 3 — Security Architecture (18%)
+## Topic 3 — Security Architecture
 
-| Lab | Objective | Title | Tools | Time |
-|---|---|---|---|---|
-| 17 | 3.1 Architecture Models | [Cloud Shared Responsibility and IAM Least Privilege](lab-17-cloud-shared-responsibility/README.md) | jq, python3, awk, column (bsdextrautils) | ~25 min |
-| 18 | 3.1 Architecture Models | [Container Security with Docker](lab-18-container-security-docker/README.md) | docker.io, capsh (libcap2-bin), trivy | ~30 min |
-| 19 | 3.2 Securing Enterprise Infrastructure | [Network Segmentation and Security Zones](lab-19-network-segmentation/README.md) | ip netns, veth, iptables, netcat, curl, python3 | ~25 min |
-| 20 | 3.2 Securing Enterprise Infrastructure | [Stateful Firewall with UFW and nftables](lab-20-firewall-ufw-nftables/README.md) | ufw, nftables, iptables, netcat, curl, ip netns | ~25 min |
-| 21 | 3.2 Securing Enterprise Infrastructure | [Web Application Firewall with ModSecurity and the OWASP CRS](lab-21-waf-modsecurity/README.md) | apache2, libapache2-mod-security2, modsecurity-crs, curl | ~25 min |
-| 22 | 3.2 Securing Enterprise Infrastructure | [Site-to-Site VPN with WireGuard](lab-22-vpn-wireguard/README.md) | wireguard-tools, ip netns, tcpdump, netcat | ~25 min |
-| 23 | 3.3 Protecting Data | [Data Classification and Data Loss Prevention](lab-23-data-classification-dlp/README.md) | python3 (re, hmac, secrets), openssl, chmod/chown, useradd | ~25 min |
-| 24 | 3.3 Protecting Data | [Data at Rest: LUKS2 Disk Encryption](lab-24-disk-encryption-luks/README.md) | cryptsetup, losetup, mkfs.ext4, grep | ~15 min |
-| 25 | 3.3 Protecting Data | [Data in Transit: TLS Hardening and Cipher Audit](lab-25-tls-hardening/README.md) | nginx, openssl s_client, testssl.sh, curl | ~20 min |
-| 26 | 3.4 Resilience and Recovery | [Backup and Recovery with restic](lab-26-backup-recovery/README.md) | restic, rsync, cron, python3 | ~30 min |
-| 27 | 3.4 Resilience and Recovery | [Storage Resilience with Software RAID (mdadm)](lab-27-raid-mdadm/README.md) | mdadm, losetup, mkfs.ext4, sha256sum | ~30 min |
+| # | Lab | Simulator | Tools | You Build |
+|---|-----|-----------|-------|-----------|
+| 8 | [Compare Architecture Models for Replacing LEGACY01](lab-08-compare-architecture-models-for-replacing-legacy01.md) | [Simulate](https://tertiarycourses.github.io/TGS-2023039181-CompTIA-Certified-SecurityPlus-Training/lab.html?n=8) | Python 3.10+, labs/resources/lab08 (architecture_options.md, score_options.py, iac_drift.py, check_lab08.py) | 08-architecture-models/ containing architecture_comparison.md: workload, models, a weighted comparison of 15 considerations, recommendation, responsibility, OT decision and IaC drift findings |
+| 9 | [Simulate Zone Firewall Rules and Design Segmentation](lab-09-simulate-zone-firewall-rules-and-design-segmentation.md) | [Simulate](https://tertiarycourses.github.io/TGS-2023039181-CompTIA-Certified-SecurityPlus-Training/lab.html?n=9) | Python 3.10+, labs/resources/lab09 (zones.csv, flow_requirements.csv, segmentation_policy.md, fw_sim.py, check_lab09.py) | 09-network-security/ containing firewall_rules.csv (zone rule set ending in a logged default deny) and segmentation_design.md (zones, placement, Zero Trust, vendor access, failure modes, identity) |
+| 10 | [Classify Data and Plan Resilient, Tested Recovery](lab-10-classify-data-and-plan-resilient-tested-recovery.md) | [Simulate](https://tertiarycourses.github.io/TGS-2023039181-CompTIA-Certified-SecurityPlus-Training/lab.html?n=10) | Python 3.10+, labs/resources/lab10 (data_inventory.csv, business_impact.csv, backup_report.py, check_lab10.py) | 10-data-protection-resilience/ containing data_classification.csv (9 classified data sets) and recovery_plan.md (targets, backup strategy, gap findings, restore tests, sites, metrics) |
 
-## Domain 4 — Security Operations (28%)
+## Topic 4 — Security Operations
 
-| Lab | Objective | Title | Tools | Time |
-|---|---|---|---|---|
-| 28 | 4.1 Securing Computing Resources | [Mobile and Endpoint Hardening Baseline](lab-28-mobile-endpoint-hardening/README.md) | libpam-pwquality, dconf-cli, cryptsetup, jq | ~10 min |
-| 29 | 4.1 Securing Computing Resources | [Application Security: Validation, SAST and Code Signing](lab-29-appsec-sast-code-signing/README.md) | bandit (venv), gnupg, systemd-run, jq | ~15 min |
-| 30 | 4.2 Asset Management | [Asset Inventory, Media Sanitisation and Disposal Certificate](lab-30-data-sanitisation/README.md) | util-linux, coreutils, shred, cryptsetup, jq | ~10 min |
-| 31 | 4.3 Vulnerability Management | [Vulnerability Scanning, Confirmation and Rescan](lab-31-vulnerability-scanning/README.md) | apache2, nmap, nikto, curl | ~15 min |
-| 32 | 4.3 Vulnerability Management | [Vulnerability Management Pipeline with Trivy](lab-32-vulnerability-management-trivy/README.md) | trivy, curl, jq | ~10 min |
-| 33 | 4.4 Alerting & Monitoring | [SIEM Alerting and Monitoring with Wazuh](lab-33-siem-wazuh/README.md) | wazuh-manager, wazuh-indexer, curl, jq | ~25 min |
-| 34 | 4.4 Alerting & Monitoring | [File Integrity Monitoring with AIDE](lab-34-file-integrity-aide/README.md) | aide, cron, logger, journalctl | ~20 min |
-| 35 | 4.5 Enterprise Security Capabilities | [Secure Remote Access: SSH Hardening and Fail2ban](lab-35-ssh-hardening-fail2ban/README.md) | openssh-server, fail2ban, nftables, ssh-keygen | ~20 min |
-| 36 | 4.5 Enterprise Security Capabilities | [Network IDS with Suricata](lab-36-ids-suricata/README.md) | suricata, suricata-update, jq, nmap | ~20 min |
-| 37 | 4.5 Enterprise Security Capabilities | [Endpoint Detection and Response with osquery](lab-37-edr-osquery/README.md) | osquery, osqueryd, jq, netcat-openbsd | ~20 min |
-| 38 | 4.6 Identity & Access Management | [Identity & Access Management with PAM and sudo](lab-38-iam-pam-sudo/README.md) | sudo, acl, libpam-pwquality, pam_faillock, pam_time, pamtester, chage | ~20 min |
-| 39 | 4.6 Identity & Access Management | [Multifactor Authentication with TOTP](lab-39-mfa-totp/README.md) | libpam-google-authenticator, oathtool, qrencode, pamtester, openssh-server | ~15 min |
-| 40 | 4.7 Automation & Orchestration | [Automation and Orchestration with a Mini-SOAR Playbook](lab-40-automation-soar/README.md) | jq, shellcheck, iptables, curl, python3, systemd, logger | ~15 min |
-| 41 | 4.8 Incident Response | [Incident Response: Live Triage](lab-41-incident-response-triage/README.md) | cron, procps, iproute2, psmisc, lsof, sha256sum, iptables | ~15 min |
-| 42 | 4.8 Incident Response | [Digital Forensics: Acquisition & Chain of Custody](lab-42-digital-forensics-acquisition/README.md) | dcfldd, dd, sleuthkit, foremost, losetup, blockdev, sha256sum | ~15 min |
-| 43 | 4.9 Investigation Data Sources | [Packet Capture and Traffic Analysis with tcpdump and tshark](lab-43-packet-capture-analysis/README.md) | tcpdump, tshark, dnsutils, curl, python3 | ~15 min |
-| 44 | 4.9 Investigation Data Sources | [Log Investigation: Building an Attack Timeline](lab-44-log-investigation/README.md) | grep, awk, sed, sort, uniq, journalctl, logger | ~20 min |
+| # | Lab | Simulator | Tools | You Build |
+|---|-----|-----------|-------|-----------|
+| 11 | [Harden Northstar's Servers and Reconcile the Asset Inventory](lab-11-harden-northstar-s-servers-and-reconcile-the-asset-inventory.md) | [Simulate](https://tertiarycourses.github.io/TGS-2023039181-CompTIA-Certified-SecurityPlus-Training/lab.html?n=11) | Python 3.10+, labs/resources/lab11 (compare_baseline.py, baseline, server snapshots, three asset sources) | 11-hardening-assets/ with hardening_report.md (deviation register, LEGACY01 compensating controls, reconciliation notes) and asset_inventory.csv (15 reconciled assets) |
+| 12 | [Prioritise, Remediate and Verify Northstar's Vulnerabilities](lab-12-prioritise-remediate-and-verify-northstar-s-vulnerabilities.md) | [Simulate](https://tertiarycourses.github.io/TGS-2023039181-CompTIA-Certified-SecurityPlus-Training/lab.html?n=12) | Python 3.10+, labs/resources/lab12 (vuln_tool.py, scanner, CSPM and pen test inputs, sla_policy.md) | 12-vulnerability-management/ with vulnerability_plan.csv (21 prioritised findings with rescan evidence) and vulnerability_summary.md (internal report, overdue items, identification gaps, external reporting) |
+| 13 | [Write SIEM Detections and Run Northstar's Access Review](lab-13-write-siem-detections-and-run-northstar-s-access-review.md) | [Simulate](https://tertiarycourses.github.io/TGS-2023039181-CompTIA-Certified-SecurityPlus-Training/lab.html?n=13) | Python 3.10+, labs/resources/lab13 (detect.py, siem_events.jsonl, accounts, HR roster, role matrix) | 13-monitoring-iam/ with detections.md (4+ tuned rules, tuning notes, monitoring coverage) and access_review.csv (16 accounts with finding, decision and justification) |
+| 14 | [Investigate the ConveyTech Vendor Account Incident](lab-14-investigate-the-conveytech-vendor-account-incident.md) | [Simulate](https://tertiarycourses.github.io/TGS-2023039181-CompTIA-Certified-SecurityPlus-Training/lab.html?n=14) | Python 3.10+, labs/resources/lab14 (triage_playbook.py, hash_evidence.py, artifacts/, threat_intel.csv) | 14-incident-response/ with incident_timeline.csv (12+ events, SGT, evidence references) and incident_report.md (eight IR phase sections, evidence register with SHA-256 hashes, playbook run) |
 
-## Domain 5 — Security Program Management & Oversight (20%)
+## Topic 5 — Security Program Management and Oversight
 
-| Lab | Objective | Title | Tools | Time |
-|---|---|---|---|---|
-| 45 | 5.1 Security Governance | [Governance: Policies, Standards, Procedures](lab-45-governance-policies/README.md) | bash, libpam-pwquality, visudo, /etc/issue | ~20 min |
-| 46 | 5.2 Risk Management | [Risk Register, CVSS Scoring, and Quantitative Risk](lab-46-risk-register-cvss/README.md) | python3, FIRST.org CVSS calculator, column | ~20 min |
-| 47 | 5.3 Third-Party Risk | [Supply Chain Security: SBOM and Vendor Trust](lab-47-supply-chain-sbom/README.md) | syft, sha256sum, gpg, curl | ~20 min |
-| 48 | 5.4 Security Compliance | [Compliance Audit with OpenSCAP](lab-48-compliance-openscap/README.md) | openscap-scanner/libopenscap8, ssg-base, ssg-debderived | ~40 min |
-| 49 | 5.5 Audits & Assessments | [Passive Reconnaissance / OSINT](lab-49-osint-recon/README.md) | whois, dnsutils, theHarvester, subfinder, jq | ~25 min |
-| 50 | 5.5 Audits & Assessments | [Active Reconnaissance with Nmap](lab-50-active-recon-nmap/README.md) | nmap, nginx, openssh-server | ~25 min |
-| 51 | 5.5 Audits & Assessments | [Penetration Testing in an Authorised Lab](lab-51-pentest-metasploit/README.md) | metasploit-framework, docker.io, nmap | ~30 min |
-| 52 | 5.6 Security Awareness | [Security Awareness: Phishing Simulation](lab-52-phishing-awareness-gophish/README.md) | gophish, docker.io, mailhog, curl, unzip | ~20 min |
-
-## Suggested order
-
-Follow the labs in number order — that is the SY0-701 blueprint order. Each lab is self-contained; reset the playground between labs that change PAM, firewall, routing or disk state.
-
-## Tools reference
-
-See [tools.md](tools.md) for the free-software inventory.
-
-## Legal & ethical reminder
-
-Labs that use scanning, exploitation, password-cracking, phishing-simulation or DoS techniques must be run **only** against systems you own (the Killercoda VM and containers you start in it), targets listed in a signed authorisation, or public training ranges. Unauthorised use is an offence under the **Singapore Computer Misuse Act 1993**.
+| # | Lab | Simulator | Tools | You Build |
+|---|-----|-----------|-------|-----------|
+| 15 | [Build Northstar's Risk Register and Business Impact Analysis](lab-15-build-northstar-s-risk-register-and-business-impact-analysis.md) | [Simulate](https://tertiarycourses.github.io/TGS-2023039181-CompTIA-Certified-SecurityPlus-Training/lab.html?n=15) | Python 3.10+, labs/resources/lab15 (risk_calc.py, check_lab15.py, templates, loss and BIA inputs, risk_appetite.md) | 15-risk-management/ with grc_artifacts.csv (12 classified documents and the gaps), risk_register.csv (8 scored, owned and treated risks, 3 priced) and bia.md (critical processes, MTD, RTO and RPO) |
+| 16 | [Assess ConveyTech, Map PCI DSS and PDPA, and Scope a Pen Test](lab-16-assess-conveytech-map-pci-dss-and-pdpa-and-scope-a-pen-test.md) | [Simulate](https://tertiarycourses.github.io/TGS-2023039181-CompTIA-Certified-SecurityPlus-Training/lab.html?n=16) | Python 3.10+, labs/resources/lab16 (sla_monitor.py, check_lab16.py, contracts, SLA data, questionnaire, obligations, templates) | 16-third-party-compliance/ with vendor_registry.csv (5 vendors), vendor_assessment.md (ConveyTech), compliance_map.csv (13 PCI DSS and PDPA obligations) and rules_of_engagement.md |
+| 17 | [Run the Awareness Programme and Brief the Northstar Board](lab-17-run-the-awareness-programme-and-brief-the-northstar-board.md) | [Simulate](https://tertiarycourses.github.io/TGS-2023039181-CompTIA-Certified-SecurityPlus-Training/lab.html?n=17) | Python 3.10+, labs/resources/lab17 (awareness_metrics.py, build_board_evidence.py, check_lab17.py, outline, data) | 17-awareness-capstone/ with awareness_programme.md, awareness_metrics.csv, evidence_status.csv/.md, board_report.md (seven sections) and board_qa_log.md |
 
 ---
-*TGS-2023039181 — CompTIA Security+ Certification (SY0-701) · Tertiary Infotech Academy Pte Ltd*
+
+> Use only the synthetic Northstar files supplied in labs/resources/. Every attack, scan and log exercise runs against local, deterministic practice files only - never scan, probe or test a system you are not explicitly authorised to test.
+
+
+_Tertiary Infotech Academy Pte Ltd · TGS-2023039181 · v4.0 (30 November 2026)_

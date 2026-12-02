@@ -1,0 +1,10 @@
+dataset_id,dataset,data_type,classification,critical,states,protection_methods,owner,custodian,compliance,retention,disposal
+DS-01,Cardholder data (payment tokens),TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO
+DS-02,Customer accounts,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO
+DS-03,Employee records,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO
+DS-04,Supplier and pricing data,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO
+DS-05,CCTV footage,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO
+DS-06,Backups,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO
+DS-07,Product catalogue,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO
+DS-08,StarHelp chat transcripts,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO
+DS-09,Contracts and legal files,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO
